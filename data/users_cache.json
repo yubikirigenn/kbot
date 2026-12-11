@@ -11,8 +11,8 @@
     "isPrivate": false,
     "displayName": "かろん / Karon",
     "avatarUrl": "/uploads/avatars/avatar_1_1774523195871.webp",
-    "sampledAt": "2026-12-11T14:45:16.004154+00:00",
-    "updatedAt": "2026-12-11T14:45:16.004154+00:00",
+    "sampledAt": "2026-12-11T15:02:22.448932+00:00",
+    "updatedAt": "2026-12-11T15:02:22.448932+00:00",
     "fail_count": 0
   },
   "karotter": {
@@ -27,8 +27,8 @@
     "isPrivate": false,
     "displayName": "Karotter",
     "avatarUrl": "/uploads/avatars/avatar_85_1779591535814.webp",
-    "sampledAt": "2026-12-11T14:44:58.600108+00:00",
-    "updatedAt": "2026-12-11T14:44:58.600108+00:00",
+    "sampledAt": "2026-12-11T15:02:24.888802+00:00",
+    "updatedAt": "2026-12-11T15:02:24.888802+00:00",
     "fail_count": 0
   },
   "Dr_mario": {
@@ -43,8 +43,8 @@
     "isPrivate": false,
     "displayName": "D.M",
     "avatarUrl": "/uploads/avatars/avatar_21206_1779600547961.webp",
-    "sampledAt": "2026-12-11T14:45:01.210735+00:00",
-    "updatedAt": "2026-12-11T14:45:01.210735+00:00",
+    "sampledAt": "2026-12-11T15:02:27.269698+00:00",
+    "updatedAt": "2026-12-11T15:02:27.269698+00:00",
     "fail_count": 0
   },
   "0e": {
@@ -59,8 +59,8 @@
     "isPrivate": false,
     "displayName": "Mof:Re.0eヾ(•ω•`)o",
     "avatarUrl": "/uploads/avatars/avatar_26513_1774708379050.webp",
-    "sampledAt": "2026-12-11T14:47:27.100397+00:00",
-    "updatedAt": "2026-12-11T14:47:27.100397+00:00",
+    "sampledAt": "2026-12-11T15:02:29.693491+00:00",
+    "updatedAt": "2026-12-11T15:02:29.693491+00:00",
     "fail_count": 0
   },
   "Mutou": {
@@ -70,13 +70,13 @@
     "followersCount": 1765,
     "followingCount": 2767,
     "createdAt": "2026-03-23T02:27:00.675Z",
-    "rate": 6.4596,
+    "rate": 6.4594,
     "isBot": false,
     "isPrivate": false,
     "displayName": "無糖",
     "avatarUrl": "/uploads/avatars/avatar_18779_1775192378598.webp",
-    "sampledAt": "2026-12-11T14:47:17.161334+00:00",
-    "updatedAt": "2026-12-11T14:47:17.161334+00:00",
+    "sampledAt": "2026-12-11T15:02:00.019432+00:00",
+    "updatedAt": "2026-12-11T15:02:00.019432+00:00",
     "fail_count": 0
   },
   "v0": {
@@ -91,8 +91,8 @@
     "isPrivate": false,
     "displayName": "0v0",
     "avatarUrl": "https://cdn.discordapp.com/avatars/1205604297518350340/a_a83615b5e98e8b03ed7ea8d98f4b33b6.gif",
-    "sampledAt": "2026-12-11T14:44:40.708527+00:00",
-    "updatedAt": "2026-12-11T14:44:40.708527+00:00",
+    "sampledAt": "2026-12-11T15:02:32.232003+00:00",
+    "updatedAt": "2026-12-11T15:02:32.232003+00:00",
     "fail_count": 0
   },
   "status": {
@@ -102,29 +102,30 @@
     "followersCount": 1326,
     "followingCount": 17348,
     "createdAt": "2026-03-24T05:39:05.392Z",
-    "rate": 4.0582,
+    "rate": 4.0581,
     "isBot": true,
     "isPrivate": false,
     "displayName": "status",
     "avatarUrl": "/uploads/avatars/avatar_26477_1775754495782.webp",
-    "sampledAt": "2026-12-11T14:45:22.301872+00:00",
-    "updatedAt": "2026-12-11T14:45:22.301872+00:00",
-    "fail_count": 0
+    "sampledAt": "2026-12-11T15:00:08.144042+00:00",
+    "updatedAt": "2026-12-11T15:00:08.144042+00:00",
+    "fail_count": 1,
+    "lastFailureAt": "2026-12-11T15:00:14.724427+00:00"
   },
   "syakuradrop": {
     "userId": "19483",
     "username": "syakuradrop",
-    "postsCount": 2809,
+    "postsCount": 2810,
     "followersCount": 1310,
     "followingCount": 1367,
     "createdAt": "2026-03-23T03:26:51.889Z",
-    "rate": 0.4442,
+    "rate": 0.4444,
     "isBot": false,
     "isPrivate": false,
     "displayName": "しゃくらどろっぷ",
     "avatarUrl": "/uploads/avatars/avatar_19483_1778153316665.webp",
-    "sampledAt": "2026-12-11T14:47:20.175377+00:00",
-    "updatedAt": "2026-12-11T14:47:20.175377+00:00",
+    "sampledAt": "2026-12-11T15:02:34.902716+00:00",
+    "updatedAt": "2026-12-11T15:02:34.902716+00:00",
     "fail_count": 0
   },
   "dysmorphia": {
@@ -139,8 +140,8 @@
     "isPrivate": false,
     "displayName": "ᅠ",
     "avatarUrl": "/uploads/avatars/avatar_18595_1778498374248.webp",
-    "sampledAt": "2026-12-11T14:44:27.326115+00:00",
-    "updatedAt": "2026-12-11T14:44:27.326115+00:00",
+    "sampledAt": "2026-12-11T15:02:39.987192+00:00",
+    "updatedAt": "2026-12-11T15:02:39.987192+00:00",
     "fail_count": 0
   },
   "1l": {
@@ -155,8 +156,8 @@
     "isPrivate": false,
     "displayName": "ろこもこ",
     "avatarUrl": "/uploads/avatars/avatar_18187_1784558055405.webp",
-    "sampledAt": "2026-12-11T14:44:46.031416+00:00",
-    "updatedAt": "2026-12-11T14:44:46.031416+00:00",
+    "sampledAt": "2026-12-11T15:02:46.218083+00:00",
+    "updatedAt": "2026-12-11T15:02:46.218083+00:00",
     "fail_count": 0
   },
   "G": {
@@ -171,8 +172,8 @@
     "isPrivate": false,
     "displayName": "朝姫و𒈙و",
     "avatarUrl": "/uploads/avatars/avatar_425_1776502617139.webp",
-    "sampledAt": "2026-12-11T14:44:56.347963+00:00",
-    "updatedAt": "2026-12-11T14:44:56.347963+00:00",
+    "sampledAt": "2026-12-11T14:59:11.299499+00:00",
+    "updatedAt": "2026-12-11T14:59:11.299499+00:00",
     "fail_count": 0
   },
   "1111": {
@@ -187,8 +188,8 @@
     "isPrivate": false,
     "displayName": "mor!ya?",
     "avatarUrl": "/uploads/avatars/avatar_18660_1774232075929.webp",
-    "sampledAt": "2026-12-11T14:44:34.954299+00:00",
-    "updatedAt": "2026-12-11T14:44:34.954299+00:00",
+    "sampledAt": "2026-12-11T15:02:42.322732+00:00",
+    "updatedAt": "2026-12-11T15:02:42.322732+00:00",
     "fail_count": 0
   },
   "lze_0080": {
@@ -203,8 +204,8 @@
     "isPrivate": false,
     "displayName": "lze_0080",
     "avatarUrl": "/uploads/avatars/avatar_22931_1774848838332.webp",
-    "sampledAt": "2026-12-11T14:47:37.418072+00:00",
-    "updatedAt": "2026-12-11T14:47:37.418072+00:00",
+    "sampledAt": "2026-12-11T14:57:02.611598+00:00",
+    "updatedAt": "2026-12-11T14:57:02.611598+00:00",
     "fail_count": 0
   },
   "miyaaa_96": {
@@ -214,13 +215,13 @@
     "followersCount": 1057,
     "followingCount": 1719,
     "createdAt": "2026-03-22T14:17:59.258Z",
-    "rate": 5.9631,
+    "rate": 5.9629,
     "isBot": false,
     "isPrivate": false,
     "displayName": "ちろる",
     "avatarUrl": "/uploads/avatars/avatar_1278_1786806371983.webp",
-    "sampledAt": "2026-12-11T14:46:59.216376+00:00",
-    "updatedAt": "2026-12-11T14:46:59.216376+00:00",
+    "sampledAt": "2026-12-11T15:01:39.923408+00:00",
+    "updatedAt": "2026-12-11T15:01:39.923408+00:00",
     "fail_count": 0
   },
   "ebitama": {
@@ -235,8 +236,8 @@
     "isPrivate": false,
     "displayName": "えびたま✎Ebi-tama",
     "avatarUrl": "/uploads/avatars/avatar_30198_1774601734505.webp",
-    "sampledAt": "2026-12-11T14:47:24.543737+00:00",
-    "updatedAt": "2026-12-11T14:47:24.543737+00:00",
+    "sampledAt": "2026-12-11T14:56:50.258795+00:00",
+    "updatedAt": "2026-12-11T14:56:50.258795+00:00",
     "fail_count": 0
   },
   "M1": {
@@ -251,8 +252,8 @@
     "isPrivate": false,
     "displayName": "まーくん🍵",
     "avatarUrl": "/uploads/avatars/avatar_18721_1784766040549.webp",
-    "sampledAt": "2026-12-11T14:45:31.975627+00:00",
-    "updatedAt": "2026-12-11T14:45:31.975627+00:00",
+    "sampledAt": "2026-12-11T15:00:12.378670+00:00",
+    "updatedAt": "2026-12-11T15:00:12.378670+00:00",
     "fail_count": 0
   },
   "siratori_hakuga": {
@@ -267,8 +268,8 @@
     "isPrivate": false,
     "displayName": "高羽史彦に憧れたフォローマン🛜",
     "avatarUrl": "/uploads/avatars/avatar_18197_1774228685553.webp",
-    "sampledAt": "2026-12-11T14:44:47.550833+00:00",
-    "updatedAt": "2026-12-11T14:44:47.550833+00:00",
+    "sampledAt": "2026-12-11T14:58:51.356899+00:00",
+    "updatedAt": "2026-12-11T14:58:51.356899+00:00",
     "fail_count": 0
   },
   "clean": {
@@ -283,8 +284,8 @@
     "isPrivate": false,
     "displayName": "神奈川クリーンアップ団体",
     "avatarUrl": "/uploads/avatars/avatar_20771_1774246082808.webp",
-    "sampledAt": "2026-12-11T14:48:21.637429+00:00",
-    "updatedAt": "2026-12-11T14:48:21.637429+00:00",
+    "sampledAt": "2026-12-11T14:57:20.278085+00:00",
+    "updatedAt": "2026-12-11T14:57:20.278085+00:00",
     "fail_count": 0
   },
   "Naze": {
@@ -299,8 +300,8 @@
     "isPrivate": false,
     "displayName": "なぜ",
     "avatarUrl": "/uploads/avatars/avatar_23190_1785999622177.webp",
-    "sampledAt": "2026-12-11T14:45:29.287552+00:00",
-    "updatedAt": "2026-12-11T14:45:29.287552+00:00",
+    "sampledAt": "2026-12-11T15:00:00.321541+00:00",
+    "updatedAt": "2026-12-11T15:00:00.321541+00:00",
     "fail_count": 0
   },
   "nanoka": {
@@ -315,8 +316,8 @@
     "isPrivate": false,
     "displayName": "計画性のないナノカちゃん",
     "avatarUrl": "/uploads/avatars/avatar_22704_1774257629877.webp",
-    "sampledAt": "2026-12-11T14:47:43.306475+00:00",
-    "updatedAt": "2026-12-11T14:47:43.306475+00:00",
+    "sampledAt": "2026-12-11T14:57:07.697147+00:00",
+    "updatedAt": "2026-12-11T14:57:07.697147+00:00",
     "fail_count": 0
   },
   "kesuikemayaku": {
@@ -331,8 +332,8 @@
     "isPrivate": false,
     "displayName": "けいすけ＠限界突破",
     "avatarUrl": "/uploads/avatars/avatar_18179_1774269305097.webp",
-    "sampledAt": "2026-12-11T14:44:30.056146+00:00",
-    "updatedAt": "2026-12-11T14:44:30.056146+00:00",
+    "sampledAt": "2026-12-11T14:58:07.110532+00:00",
+    "updatedAt": "2026-12-11T14:58:07.110532+00:00",
     "fail_count": 0
   },
   "zc": {
@@ -347,8 +348,8 @@
     "isPrivate": false,
     "displayName": "adsfsdfafdafsffsd",
     "avatarUrl": "/uploads/avatars/avatar_36905_1786165656919.webp",
-    "sampledAt": "2026-12-11T12:35:53.676150+00:00",
-    "updatedAt": "2026-12-11T12:35:53.676150+00:00",
+    "sampledAt": "2026-12-11T14:56:36.683387+00:00",
+    "updatedAt": "2026-12-11T14:56:36.683387+00:00",
     "fail_count": 0
   },
   "Wp": {
@@ -358,13 +359,13 @@
     "followersCount": 679,
     "followingCount": 1390,
     "createdAt": "2026-03-23T09:25:29.879Z",
-    "rate": 0.3078,
+    "rate": 0.3077,
     "isBot": false,
     "isPrivate": false,
     "displayName": "ﾜｯﾎﾟﾌ🔪",
     "avatarUrl": "/uploads/avatars/avatar_22748_1774597202018.webp",
-    "sampledAt": "2026-12-11T12:35:13.551858+00:00",
-    "updatedAt": "2026-12-11T12:35:13.551858+00:00",
+    "sampledAt": "2026-12-11T14:55:58.019795+00:00",
+    "updatedAt": "2026-12-11T14:55:58.019795+00:00",
     "fail_count": 0
   },
   "WinMacX_NT": {
@@ -374,13 +375,13 @@
     "followersCount": 809,
     "followingCount": 1812,
     "createdAt": "2026-03-23T02:51:19.251Z",
-    "rate": 1.5247,
+    "rate": 1.5246,
     "isBot": false,
     "isPrivate": false,
     "displayName": "マイマック",
     "avatarUrl": "/uploads/avatars/avatar_19039_1774234511935.webp",
-    "sampledAt": "2026-12-11T14:45:06.381729+00:00",
-    "updatedAt": "2026-12-11T14:45:06.381729+00:00",
+    "sampledAt": "2026-12-11T14:59:22.017218+00:00",
+    "updatedAt": "2026-12-11T14:59:22.017218+00:00",
     "fail_count": 0
   },
   "Hima_dayo": {
@@ -422,13 +423,13 @@
     "followersCount": 638,
     "followingCount": 1394,
     "createdAt": "2026-03-30T15:41:47.685Z",
-    "rate": 2.4629,
+    "rate": 2.4628,
     "isBot": false,
     "isPrivate": false,
     "displayName": "最最最大最最最強最最最高最高",
     "avatarUrl": "/uploads/avatars/avatar_33120_1795873286929.webp",
-    "sampledAt": "2026-12-11T14:44:13.394315+00:00",
-    "updatedAt": "2026-12-11T14:44:13.394315+00:00",
+    "sampledAt": "2026-12-11T15:01:17.731000+00:00",
+    "updatedAt": "2026-12-11T15:01:17.731000+00:00",
     "fail_count": 0
   },
   "KAMI": {
@@ -645,13 +646,13 @@
     "followersCount": 523,
     "followingCount": 760,
     "createdAt": "2026-03-26T16:44:25.414Z",
-    "rate": 3.5013,
+    "rate": 3.5011,
     "isBot": false,
     "isPrivate": false,
     "displayName": "まめくろ",
     "avatarUrl": "/uploads/avatars/avatar_30023_1778140266142.webp",
-    "sampledAt": "2026-12-11T14:47:39.425595+00:00",
-    "updatedAt": "2026-12-11T14:47:39.425595+00:00",
+    "sampledAt": "2026-12-11T15:02:02.560745+00:00",
+    "updatedAt": "2026-12-11T15:02:02.560745+00:00",
     "fail_count": 0
   },
   "Rami": {
@@ -681,8 +682,8 @@
     "isPrivate": false,
     "displayName": "†🤔inmχ🤔†",
     "avatarUrl": "/uploads/avatars/avatar_22307_1796163169898.webp",
-    "sampledAt": "2026-12-11T14:45:25.718587+00:00",
-    "updatedAt": "2026-12-11T14:45:25.718587+00:00",
+    "sampledAt": "2026-12-11T14:54:50.133315+00:00",
+    "updatedAt": "2026-12-11T14:54:50.133315+00:00",
     "fail_count": 0
   },
   "a": {
@@ -729,8 +730,8 @@
     "isPrivate": false,
     "displayName": "田所浩二",
     "avatarUrl": "/uploads/avatars/avatar_19451_1774438550687.webp",
-    "sampledAt": "2026-12-11T12:28:30.685963+00:00",
-    "updatedAt": "2026-12-11T12:28:30.685963+00:00",
+    "sampledAt": "2026-12-11T14:49:27.553590+00:00",
+    "updatedAt": "2026-12-11T14:49:27.553590+00:00",
     "fail_count": 0
   },
   "zz_": {
@@ -820,29 +821,29 @@
     "followersCount": 397,
     "followingCount": 485,
     "createdAt": "2026-03-24T05:45:31.025Z",
-    "rate": 1.4291,
+    "rate": 1.429,
     "isBot": false,
     "isPrivate": false,
     "displayName": "なすび。@ショタ",
     "avatarUrl": "https://cdn.discordapp.com/avatars/1485802921550417932/a2b5defd1c04021656070d1ed080ea62.png",
-    "sampledAt": "2026-12-11T14:46:42.393338+00:00",
-    "updatedAt": "2026-12-11T14:46:42.393338+00:00",
+    "sampledAt": "2026-12-11T15:01:12.334902+00:00",
+    "updatedAt": "2026-12-11T15:01:12.334902+00:00",
     "fail_count": 0
   },
   "DA": {
     "userId": "8117",
     "username": "DA",
-    "postsCount": 21692,
+    "postsCount": 21693,
     "followersCount": 464,
     "followingCount": 1048,
     "createdAt": "2026-03-22T15:13:18.631Z",
-    "rate": 3.4238,
+    "rate": 3.4239,
     "isBot": false,
     "isPrivate": false,
     "displayName": "だゆ",
     "avatarUrl": "/uploads/avatars/avatar_8117_1775405944261.webp",
-    "sampledAt": "2026-12-11T14:47:30.365555+00:00",
-    "updatedAt": "2026-12-11T14:47:30.365555+00:00",
+    "sampledAt": "2026-12-11T15:01:32.661977+00:00",
+    "updatedAt": "2026-12-11T15:01:32.661977+00:00",
     "fail_count": 0
   },
   "yozakura": {
@@ -868,13 +869,13 @@
     "followersCount": 477,
     "followingCount": 1149,
     "createdAt": "2026-04-19T09:51:56.760Z",
-    "rate": 3.8463,
+    "rate": 3.8461,
     "isBot": false,
     "isPrivate": false,
     "displayName": "天オ(かしこいんちゅ)🐴",
     "avatarUrl": "https://cdn.discordapp.com/avatars/1437369129496481863/0b7374abad774cf60e809994b7c0e396.png",
-    "sampledAt": "2026-12-11T14:45:41.952919+00:00",
-    "updatedAt": "2026-12-11T14:45:41.952919+00:00",
+    "sampledAt": "2026-12-11T15:02:04.718360+00:00",
+    "updatedAt": "2026-12-11T15:02:04.718360+00:00",
     "fail_count": 0
   },
   "hibari_wings": {
@@ -1074,13 +1075,13 @@
     "followersCount": 321,
     "followingCount": 362,
     "createdAt": "2026-03-27T12:10:47.458Z",
-    "rate": 1.5547,
+    "rate": 1.5546,
     "isBot": false,
     "isPrivate": false,
     "displayName": "肉体美",
     "avatarUrl": "/uploads/avatars/avatar_31487_1792312087075.webp",
-    "sampledAt": "2026-12-11T14:45:43.424567+00:00",
-    "updatedAt": "2026-12-11T14:45:43.424567+00:00",
+    "sampledAt": "2026-12-11T15:00:30.834597+00:00",
+    "updatedAt": "2026-12-11T15:00:30.834597+00:00",
     "fail_count": 0
   },
   "American": {
@@ -1232,13 +1233,13 @@
     "followersCount": 280,
     "followingCount": 319,
     "createdAt": "2026-03-23T01:45:24.642Z",
-    "rate": 2.0723,
+    "rate": 2.0722,
     "isBot": false,
     "isPrivate": false,
     "displayName": "🐚ｵｲｵｲｽﾀｰ🐚",
     "avatarUrl": "/uploads/avatars/avatar_18425_1787575334486.webp",
-    "sampledAt": "2026-12-11T14:44:45.004937+00:00",
-    "updatedAt": "2026-12-11T14:44:45.004937+00:00",
+    "sampledAt": "2026-12-11T14:59:03.917968+00:00",
+    "updatedAt": "2026-12-11T14:59:03.917968+00:00",
     "fail_count": 0
   },
   "Rayella_sub": {
@@ -1294,13 +1295,13 @@
     "followersCount": 164,
     "followingCount": 169,
     "createdAt": "2026-03-19T04:35:54.506Z",
-    "rate": 0.4864,
+    "rate": 0.4863,
     "isBot": false,
     "isPrivate": true,
     "displayName": "みにかろん",
     "avatarUrl": "/uploads/avatars/avatar_50_1780713415711.webp",
-    "sampledAt": "2026-12-11T12:36:08.782829+00:00",
-    "updatedAt": "2026-12-11T12:36:08.782829+00:00",
+    "sampledAt": "2026-12-11T14:56:51.420193+00:00",
+    "updatedAt": "2026-12-11T14:56:51.420193+00:00",
     "fail_count": 0
   },
   "rimes_1": {
@@ -1326,13 +1327,13 @@
     "followersCount": 292,
     "followingCount": 348,
     "createdAt": "2026-03-22T17:10:24.289Z",
-    "rate": 3.1401,
+    "rate": 3.1399,
     "isBot": false,
     "isPrivate": false,
     "displayName": "koi (れいか)",
     "avatarUrl": "/uploads/avatars/avatar_17539_1786307510869.webp",
-    "sampledAt": "2026-12-11T14:45:49.466496+00:00",
-    "updatedAt": "2026-12-11T14:45:49.466496+00:00",
+    "sampledAt": "2026-12-11T15:02:07.446555+00:00",
+    "updatedAt": "2026-12-11T15:02:07.446555+00:00",
     "fail_count": 0
   },
   "Mumei_HK": {
@@ -1374,13 +1375,13 @@
     "followersCount": 210,
     "followingCount": 160,
     "createdAt": "2026-03-27T05:10:04.126Z",
-    "rate": 1.5313,
+    "rate": 1.5312,
     "isBot": false,
     "isPrivate": false,
     "displayName": "tuka",
     "avatarUrl": "/uploads/avatars/avatar_30402_1774872430061.webp",
-    "sampledAt": "2026-12-11T14:46:57.671050+00:00",
-    "updatedAt": "2026-12-11T14:46:57.671050+00:00",
+    "sampledAt": "2026-12-11T14:56:21.816517+00:00",
+    "updatedAt": "2026-12-11T14:56:21.816517+00:00",
     "fail_count": 0
   },
   "User_name": {
@@ -1427,8 +1428,8 @@
     "isPrivate": false,
     "displayName": "禁断症状@Kindansyojo1凍結",
     "avatarUrl": "/uploads/avatars/avatar_19362_1782893270505.webp",
-    "sampledAt": "2026-12-11T12:28:13.021782+00:00",
-    "updatedAt": "2026-12-11T12:28:13.021782+00:00",
+    "sampledAt": "2026-12-11T14:49:08.816490+00:00",
+    "updatedAt": "2026-12-11T14:49:08.816490+00:00",
     "fail_count": 0
   },
   "49": {
@@ -1553,8 +1554,8 @@
     "isPrivate": false,
     "displayName": "シンシン☑️ネタカロチャレンジ252",
     "avatarUrl": "/uploads/avatars/avatar_32948_1785682832322.webp",
-    "sampledAt": "2026-12-11T14:46:51.630852+00:00",
-    "updatedAt": "2026-12-11T14:46:51.630852+00:00",
+    "sampledAt": "2026-12-11T15:01:58.265288+00:00",
+    "updatedAt": "2026-12-11T15:01:58.265288+00:00",
     "fail_count": 0
   },
   "armed": {
@@ -1701,17 +1702,17 @@
   "elaphe1018": {
     "userId": "17532",
     "username": "elaphe1018",
-    "postsCount": 5622,
+    "postsCount": 5623,
     "followersCount": 435,
     "followingCount": 1667,
     "createdAt": "2026-03-22T17:09:03.242Z",
-    "rate": 0.8876,
+    "rate": 0.8878,
     "isBot": false,
     "isPrivate": false,
     "displayName": "えらふ",
     "avatarUrl": "/uploads/avatars/avatar_17532_1774546946967.webp",
-    "sampledAt": "2026-12-11T14:46:44.254423+00:00",
-    "updatedAt": "2026-12-11T14:46:44.254423+00:00",
+    "sampledAt": "2026-12-11T15:00:57.359837+00:00",
+    "updatedAt": "2026-12-11T15:00:57.359837+00:00",
     "fail_count": 0
   },
   "appipinopi": {
@@ -1865,13 +1866,13 @@
     "followersCount": 344,
     "followingCount": 571,
     "createdAt": "2026-04-18T00:28:20.983Z",
-    "rate": 2.2905,
+    "rate": 2.2904,
     "isBot": false,
     "isPrivate": false,
     "displayName": "しがないオタク（ちょい病み）",
     "avatarUrl": "/uploads/avatars/avatar_34510_1796539563863.webp",
-    "sampledAt": "2026-12-11T14:45:41.482381+00:00",
-    "updatedAt": "2026-12-11T14:45:41.482381+00:00",
+    "sampledAt": "2026-12-11T15:00:22.449825+00:00",
+    "updatedAt": "2026-12-11T15:00:22.449825+00:00",
     "fail_count": 0
   },
   "yudetamago": {
@@ -1902,8 +1903,8 @@
     "isPrivate": false,
     "displayName": "しき",
     "avatarUrl": "/uploads/avatars/avatar_21935_1790522646795.webp",
-    "sampledAt": "2026-12-11T14:44:19.969916+00:00",
-    "updatedAt": "2026-12-11T14:44:19.969916+00:00",
+    "sampledAt": "2026-12-11T15:01:49.996103+00:00",
+    "updatedAt": "2026-12-11T15:01:49.996103+00:00",
     "fail_count": 0
   },
   "ikareponchikunn": {
@@ -1933,8 +1934,8 @@
     "isPrivate": false,
     "displayName": "わたあめ",
     "avatarUrl": "/uploads/avatars/avatar_30314_1792038788877.webp",
-    "sampledAt": "2026-12-11T14:47:31.854535+00:00",
-    "updatedAt": "2026-12-11T14:47:31.854535+00:00",
+    "sampledAt": "2026-12-11T14:56:57.652456+00:00",
+    "updatedAt": "2026-12-11T14:56:57.652456+00:00",
     "fail_count": 0
   },
   "tyotyoyu_1022": {
@@ -2044,8 +2045,8 @@
     "isPrivate": false,
     "displayName": "賞金首20億のタツ@クソリプは脇舐め",
     "avatarUrl": "/uploads/avatars/avatar_36693_1794310516041.webp",
-    "sampledAt": "2026-12-11T12:27:57.790190+00:00",
-    "updatedAt": "2026-12-11T12:27:57.790190+00:00",
+    "sampledAt": "2026-12-11T14:48:53.458600+00:00",
+    "updatedAt": "2026-12-11T14:48:53.458600+00:00",
     "fail_count": 0
   },
   "aska": {
@@ -2081,17 +2082,17 @@
   "kamome_kgt": {
     "userId": "36106",
     "username": "kamome_kgt",
-    "postsCount": 7666,
+    "postsCount": 7672,
     "followersCount": 214,
     "followingCount": 339,
     "createdAt": "2026-05-03T10:05:04.712Z",
-    "rate": 1.4381,
+    "rate": 1.4386,
     "isBot": false,
     "isPrivate": false,
     "displayName": "かもめが翔んだ日",
     "avatarUrl": "/uploads/avatars/avatar_36106_1778837067218.webp",
-    "sampledAt": "2026-12-11T12:33:16.369536+00:00",
-    "updatedAt": "2026-12-11T12:33:16.369536+00:00",
+    "sampledAt": "2026-12-11T15:01:19.760552+00:00",
+    "updatedAt": "2026-12-11T15:01:19.760552+00:00",
     "fail_count": 0
   },
   "Lens": {
@@ -2117,13 +2118,13 @@
     "followersCount": 205,
     "followingCount": 204,
     "createdAt": "2026-03-23T08:01:37.611Z",
-    "rate": 3.9764,
+    "rate": 3.9763,
     "isBot": false,
     "isPrivate": false,
     "displayName": "鯖感",
     "avatarUrl": "/uploads/avatars/avatar_22232_1795133412935.webp",
-    "sampledAt": "2026-12-11T14:44:48.330927+00:00",
-    "updatedAt": "2026-12-11T14:44:48.330927+00:00",
+    "sampledAt": "2026-12-11T15:00:52.228989+00:00",
+    "updatedAt": "2026-12-11T15:00:52.228989+00:00",
     "fail_count": 0
   },
   "kamata_kuririn": {
@@ -2245,13 +2246,13 @@
     "followersCount": 47,
     "followingCount": 17,
     "createdAt": "2026-07-22T21:30:55.220Z",
-    "rate": 0.3539,
+    "rate": 0.3537,
     "isBot": false,
     "isPrivate": false,
     "displayName": "カッパ2",
     "avatarUrl": "/uploads/avatars/avatar_37616_1784757242725.webp",
-    "sampledAt": "2026-12-11T12:39:56.098632+00:00",
-    "updatedAt": "2026-12-11T12:39:56.098632+00:00",
+    "sampledAt": "2026-12-11T15:00:35.106008+00:00",
+    "updatedAt": "2026-12-11T15:00:35.106008+00:00",
     "fail_count": 0
   },
   "Aneber": {
@@ -2456,24 +2457,24 @@
     "isPrivate": false,
     "displayName": "峰羅こもね",
     "avatarUrl": "/uploads/avatars/avatar_20114_1787290660206.webp",
-    "sampledAt": "2026-12-11T14:45:08.358179+00:00",
-    "updatedAt": "2026-12-11T14:45:08.358179+00:00",
+    "sampledAt": "2026-12-11T15:01:04.818860+00:00",
+    "updatedAt": "2026-12-11T15:01:04.818860+00:00",
     "fail_count": 0
   },
   "bot": {
     "userId": "37026",
     "username": "bot",
-    "postsCount": 226,
+    "postsCount": 228,
     "followersCount": 34,
     "followingCount": 27,
     "createdAt": "2026-06-03T13:34:48.577Z",
-    "rate": 0.0493,
+    "rate": 0.0497,
     "isBot": true,
     "isPrivate": true,
     "displayName": "鯖缶愛好家會",
     "avatarUrl": "/uploads/avatars/avatar_37026_1780493701385.webp",
-    "sampledAt": "2026-12-11T12:35:48.998099+00:00",
-    "updatedAt": "2026-12-11T12:35:48.998099+00:00",
+    "sampledAt": "2026-12-11T14:56:31.588324+00:00",
+    "updatedAt": "2026-12-11T14:56:31.588324+00:00",
     "fail_count": 0
   },
   "Tsukuyo_Sakura": {
@@ -2483,13 +2484,13 @@
     "followersCount": 76,
     "followingCount": 21,
     "createdAt": "2026-07-06T21:47:24.863Z",
-    "rate": 2.7287,
+    "rate": 2.7285,
     "isBot": false,
     "isPrivate": false,
     "displayName": "月夜桜",
     "avatarUrl": "/uploads/avatars/avatar_37399_1785153137339.webp",
-    "sampledAt": "2026-12-11T14:45:35.227585+00:00",
-    "updatedAt": "2026-12-11T14:45:35.227585+00:00",
+    "sampledAt": "2026-12-11T15:02:17.265111+00:00",
+    "updatedAt": "2026-12-11T15:02:17.265111+00:00",
     "fail_count": 0
   },
   "nakatayukkuri": {
@@ -2769,13 +2770,13 @@
     "followersCount": 252,
     "followingCount": 270,
     "createdAt": "2026-03-25T13:20:12.524Z",
-    "rate": 2.3226,
+    "rate": 2.3225,
     "isBot": false,
     "isPrivate": false,
     "displayName": "𝑅𝑎𝑦𝑒𝑙𝑙𝑎",
     "avatarUrl": "/uploads/avatars/avatar_29231_1795967424919.webp",
-    "sampledAt": "2026-12-11T14:47:49.498852+00:00",
-    "updatedAt": "2026-12-11T14:47:49.498852+00:00",
+    "sampledAt": "2026-12-11T15:01:44.907459+00:00",
+    "updatedAt": "2026-12-11T15:01:44.907459+00:00",
     "fail_count": 0
   },
   "ark": {
@@ -2785,13 +2786,13 @@
     "followersCount": 123,
     "followingCount": 140,
     "createdAt": "2026-04-07T03:55:27.809Z",
-    "rate": 0.4957,
+    "rate": 0.4956,
     "isBot": false,
     "isPrivate": true,
     "displayName": "會の鍵",
     "avatarUrl": "/uploads/avatars/avatar_33567_1780905498189.webp",
-    "sampledAt": "2026-12-11T12:37:08.896643+00:00",
-    "updatedAt": "2026-12-11T12:37:08.896643+00:00",
+    "sampledAt": "2026-12-11T14:57:52.019109+00:00",
+    "updatedAt": "2026-12-11T14:57:52.019109+00:00",
     "fail_count": 0
   },
   "amamPB": {
@@ -3182,13 +3183,13 @@
     "followersCount": 142,
     "followingCount": 156,
     "createdAt": "2026-03-28T05:48:52.127Z",
-    "rate": 1.1239,
+    "rate": 1.1238,
     "isBot": false,
     "isPrivate": false,
     "displayName": "ソビエト社会主義共和国連邦☭",
     "avatarUrl": "/uploads/avatars/avatar_32342_1788691648632.webp",
-    "sampledAt": "2026-12-11T14:46:46.530303+00:00",
-    "updatedAt": "2026-12-11T14:46:46.530303+00:00",
+    "sampledAt": "2026-12-11T15:01:53.465939+00:00",
+    "updatedAt": "2026-12-11T15:01:53.465939+00:00",
     "fail_count": 0
   },
   "D": {
@@ -3214,13 +3215,13 @@
     "followersCount": 324,
     "followingCount": 505,
     "createdAt": "2026-04-18T02:16:10.177Z",
-    "rate": 0.8881,
+    "rate": 0.8878,
     "isBot": false,
     "isPrivate": false,
     "displayName": "らどらいと",
     "avatarUrl": "/uploads/avatars/avatar_34558_1796292309725.webp",
-    "sampledAt": "2026-12-11T12:38:33.506582+00:00",
-    "updatedAt": "2026-12-11T12:38:33.506582+00:00",
+    "sampledAt": "2026-12-11T14:59:12.062302+00:00",
+    "updatedAt": "2026-12-11T14:59:12.062302+00:00",
     "fail_count": 0
   },
   "Happy_Angel": {
@@ -3385,17 +3386,17 @@
   "tela": {
     "userId": "18374",
     "username": "tela",
-    "postsCount": 28698,
+    "postsCount": 28702,
     "followersCount": 132,
     "followingCount": 8,
     "createdAt": "2026-03-23T01:40:18.065Z",
-    "rate": 4.5372,
+    "rate": 4.5376,
     "isBot": false,
     "isPrivate": false,
     "displayName": "手楽",
     "avatarUrl": "/uploads/avatars/avatar_18374_1796287567565.webp",
-    "sampledAt": "2026-12-11T14:44:53.552470+00:00",
-    "updatedAt": "2026-12-11T14:44:53.552470+00:00",
+    "sampledAt": "2026-12-11T15:00:35.288593+00:00",
+    "updatedAt": "2026-12-11T15:00:35.288593+00:00",
     "fail_count": 0
   },
   "yupadayo": {
@@ -3707,13 +3708,13 @@
     "followersCount": 118,
     "followingCount": 85,
     "createdAt": "2026-03-22T13:38:31.591Z",
-    "rate": 2.7227,
+    "rate": 2.7226,
     "isBot": false,
     "isPrivate": false,
     "displayName": "ドミニカの犬砲𝑽𝑺@powerd by 𝓭𝓸𝓰",
     "avatarUrl": "/uploads/avatars/avatar_1115_1791954698316.webp",
-    "sampledAt": "2026-12-11T14:45:37.113625+00:00",
-    "updatedAt": "2026-12-11T14:45:37.113625+00:00",
+    "sampledAt": "2026-12-11T15:02:12.270544+00:00",
+    "updatedAt": "2026-12-11T15:02:12.270544+00:00",
     "fail_count": 0
   },
   "a_ya": {
@@ -3774,8 +3775,8 @@
     "isPrivate": false,
     "displayName": "2@2",
     "avatarUrl": "/uploads/avatars/avatar_36109_1780586369497.webp",
-    "sampledAt": "2026-12-11T12:29:12.821896+00:00",
-    "updatedAt": "2026-12-11T12:29:12.821896+00:00",
+    "sampledAt": "2026-12-11T14:50:03.521205+00:00",
+    "updatedAt": "2026-12-11T14:50:03.521205+00:00",
     "fail_count": 0
   },
   "b8": {
@@ -3918,8 +3919,8 @@
     "isPrivate": false,
     "displayName": "赤髪のとも",
     "avatarUrl": "/uploads/avatars/avatar_30465_1774591824054.webp",
-    "sampledAt": "2026-12-11T14:44:42.433683+00:00",
-    "updatedAt": "2026-12-11T14:44:42.433683+00:00",
+    "sampledAt": "2026-12-11T14:58:53.587104+00:00",
+    "updatedAt": "2026-12-11T14:58:53.587104+00:00",
     "fail_count": 0
   },
   "henoke": {
@@ -3929,13 +3930,13 @@
     "followersCount": 282,
     "followingCount": 441,
     "createdAt": "2026-03-30T00:13:50.768Z",
-    "rate": 0.1615,
+    "rate": 0.1614,
     "isBot": false,
     "isPrivate": false,
     "displayName": "へのいひと",
     "avatarUrl": "/uploads/avatars/avatar_32997_1774829739441.webp",
-    "sampledAt": "2026-12-11T12:35:03.669578+00:00",
-    "updatedAt": "2026-12-11T12:35:03.669578+00:00",
+    "sampledAt": "2026-12-11T14:55:41.674257+00:00",
+    "updatedAt": "2026-12-11T14:55:41.674257+00:00",
     "fail_count": 0
   },
   "chrome_book": {
@@ -4200,13 +4201,13 @@
     "followersCount": 69,
     "followingCount": 63,
     "createdAt": "2026-09-11T15:42:34.233Z",
-    "rate": 1.6252,
+    "rate": 1.6251,
     "isBot": false,
     "isPrivate": false,
     "displayName": "ْ",
     "avatarUrl": "/uploads/avatars/avatar_42390_1796748393877.webp",
-    "sampledAt": "2026-12-11T14:47:52.468860+00:00",
-    "updatedAt": "2026-12-11T14:47:52.468860+00:00",
+    "sampledAt": "2026-12-11T15:01:34.669505+00:00",
+    "updatedAt": "2026-12-11T15:01:34.669505+00:00",
     "fail_count": 0
   },
   "cotume": {
@@ -4356,18 +4357,19 @@
   "hydrangea": {
     "userId": "27342",
     "username": "hydrangea",
-    "postsCount": 1400,
+    "postsCount": 1405,
     "followersCount": 73,
     "followingCount": 40,
     "createdAt": "2026-03-24T17:20:13.624Z",
-    "rate": 0.2227,
+    "rate": 0.2235,
     "isBot": false,
     "isPrivate": false,
     "displayName": "紫陽花",
     "avatarUrl": "/uploads/avatars/avatar_27342_1786733247870.webp",
-    "sampledAt": "2026-12-11T14:44:23.074509+00:00",
-    "updatedAt": "2026-12-11T14:44:23.074509+00:00",
-    "fail_count": 0
+    "sampledAt": "2026-12-11T14:57:59.754956+00:00",
+    "updatedAt": "2026-12-11T14:57:59.754956+00:00",
+    "fail_count": 1,
+    "lastFailureAt": "2026-12-11T15:00:24.724610+00:00"
   },
   "koutyan_yamato": {
     "userId": "155",
@@ -4643,7 +4645,7 @@
   "Qwertyrandomrei": {
     "userId": "851",
     "username": "Qwertyrandomrei",
-    "postsCount": 13176,
+    "postsCount": 13177,
     "followersCount": 78,
     "followingCount": 6,
     "createdAt": "2026-03-22T12:38:50.360Z",
@@ -4652,8 +4654,8 @@
     "isPrivate": false,
     "displayName": "Qwerty_randomrei bot",
     "avatarUrl": "/uploads/avatars/avatar_851_1778107801209.webp",
-    "sampledAt": "2026-12-11T14:45:28.152998+00:00",
-    "updatedAt": "2026-12-11T14:45:28.152998+00:00",
+    "sampledAt": "2026-12-11T15:00:44.719692+00:00",
+    "updatedAt": "2026-12-11T15:00:44.719692+00:00",
     "fail_count": 0
   },
   "rinki": {
@@ -4748,8 +4750,8 @@
     "isPrivate": false,
     "displayName": "still🇯🇵",
     "avatarUrl": "/uploads/avatars/avatar_68_1774784179902.webp",
-    "sampledAt": "2026-12-11T14:46:26.807714+00:00",
-    "updatedAt": "2026-12-11T14:46:26.807714+00:00",
+    "sampledAt": "2026-12-11T15:00:59.986840+00:00",
+    "updatedAt": "2026-12-11T15:00:59.986840+00:00",
     "fail_count": 0
   },
   "Lumberjack": {
@@ -4812,8 +4814,8 @@
     "isPrivate": false,
     "displayName": "柏木",
     "avatarUrl": "/uploads/avatars/avatar_34312_1795863119037.webp",
-    "sampledAt": "2026-12-11T14:47:35.127366+00:00",
-    "updatedAt": "2026-12-11T14:47:35.127366+00:00",
+    "sampledAt": "2026-12-11T15:01:07.459529+00:00",
+    "updatedAt": "2026-12-11T15:01:07.459529+00:00",
     "fail_count": 0
   },
   "Qwerty_Rei_fan": {
@@ -6069,8 +6071,8 @@
     "isPrivate": false,
     "displayName": "subclude",
     "avatarUrl": "/uploads/avatars/avatar_36092_1777736117462.webp",
-    "sampledAt": "2026-12-11T12:29:22.722622+00:00",
-    "updatedAt": "2026-12-11T12:29:22.722622+00:00",
+    "sampledAt": "2026-12-11T14:50:13.516469+00:00",
+    "updatedAt": "2026-12-11T14:50:13.516469+00:00",
     "fail_count": 0
   },
   "yudetamagobot": {
@@ -6092,7 +6094,7 @@
   "Eden": {
     "userId": "33551",
     "username": "Eden",
-    "postsCount": 22312,
+    "postsCount": 22313,
     "followersCount": 83,
     "followingCount": 81,
     "createdAt": "2026-04-06T21:39:52.497Z",
@@ -6101,8 +6103,8 @@
     "isPrivate": false,
     "displayName": "チーズ2525名言botⅡ",
     "avatarUrl": "/uploads/avatars/avatar_33551_1780824814568.webp",
-    "sampledAt": "2026-12-11T14:45:19.465114+00:00",
-    "updatedAt": "2026-12-11T14:45:19.465114+00:00",
+    "sampledAt": "2026-12-11T15:00:54.735390+00:00",
+    "updatedAt": "2026-12-11T15:00:54.735390+00:00",
     "fail_count": 0
   },
   "rubiks_cube": {
@@ -6531,8 +6533,8 @@
     "isPrivate": false,
     "displayName": "人々がそれを押下して'95　ver.2",
     "avatarUrl": "/uploads/avatars/avatar_37102_1796913887779.webp",
-    "sampledAt": "2026-12-11T14:46:49.486558+00:00",
-    "updatedAt": "2026-12-11T14:46:49.486558+00:00",
+    "sampledAt": "2026-12-11T15:01:29.879833+00:00",
+    "updatedAt": "2026-12-11T15:01:29.879833+00:00",
     "fail_count": 0
   },
   "bananannk31": {
@@ -6803,8 +6805,8 @@
     "isPrivate": false,
     "displayName": "Hochik1su",
     "avatarUrl": "/uploads/avatars/avatar_19951_1774240652013.webp",
-    "sampledAt": "2026-12-11T14:45:13.623666+00:00",
-    "updatedAt": "2026-12-11T14:45:13.623666+00:00",
+    "sampledAt": "2026-12-11T14:59:54.824797+00:00",
+    "updatedAt": "2026-12-11T14:59:54.824797+00:00",
     "fail_count": 0
   },
   "milkchoco_2012": {
@@ -6835,8 +6837,8 @@
     "isPrivate": false,
     "displayName": "そぶりん/¡Sovereign",
     "avatarUrl": "/uploads/avatars/avatar_22109_1789217037723.webp",
-    "sampledAt": "2026-12-11T14:47:44.652097+00:00",
-    "updatedAt": "2026-12-11T14:47:44.652097+00:00",
+    "sampledAt": "2026-12-11T14:57:10.848826+00:00",
+    "updatedAt": "2026-12-11T14:57:10.848826+00:00",
     "fail_count": 0
   },
   "ee": {
@@ -6926,13 +6928,13 @@
     "followersCount": 193,
     "followingCount": 222,
     "createdAt": "2026-03-23T15:04:08.920Z",
-    "rate": 2.7549,
+    "rate": 2.7548,
     "isBot": false,
     "isPrivate": false,
     "displayName": "チーズ2525🧀",
     "avatarUrl": "/uploads/avatars/avatar_24931_1774278270611.webp",
-    "sampledAt": "2026-12-11T14:44:37.500340+00:00",
-    "updatedAt": "2026-12-11T14:44:37.500340+00:00",
+    "sampledAt": "2026-12-11T15:02:09.931672+00:00",
+    "updatedAt": "2026-12-11T15:02:09.931672+00:00",
     "fail_count": 0
   },
   "CHIZIN_M": {
@@ -7314,8 +7316,8 @@
     "isPrivate": true,
     "displayName": "初",
     "avatarUrl": "/uploads/avatars/avatar_37477_1783780983211.webp",
-    "sampledAt": "2026-12-11T12:29:38.014481+00:00",
-    "updatedAt": "2026-12-11T12:29:38.014481+00:00",
+    "sampledAt": "2026-12-11T14:50:28.716828+00:00",
+    "updatedAt": "2026-12-11T14:50:28.716828+00:00",
     "fail_count": 0
   },
   "coffee": {
@@ -7442,8 +7444,8 @@
     "isPrivate": false,
     "displayName": "冬灯 月＠ご依頼募集中",
     "avatarUrl": "/uploads/avatars/avatar_979_1781260190282.webp",
-    "sampledAt": "2026-12-11T12:38:03.717724+00:00",
-    "updatedAt": "2026-12-11T12:38:03.717724+00:00",
+    "sampledAt": "2026-12-11T14:58:42.039751+00:00",
+    "updatedAt": "2026-12-11T14:58:42.039751+00:00",
     "fail_count": 0
   },
   "rcn": {
@@ -7469,13 +7471,13 @@
     "followersCount": 124,
     "followingCount": 39,
     "createdAt": "2026-03-26T15:25:28.982Z",
-    "rate": 0.148,
+    "rate": 0.1479,
     "isBot": false,
     "isPrivate": false,
     "displayName": "つぐた煮みのる",
     "avatarUrl": "/uploads/avatars/avatar_29979_1792673559748.webp",
-    "sampledAt": "2026-12-11T12:28:55.400156+00:00",
-    "updatedAt": "2026-12-11T12:28:55.400156+00:00",
+    "sampledAt": "2026-12-11T14:49:51.304103+00:00",
+    "updatedAt": "2026-12-11T14:49:51.304103+00:00",
     "fail_count": 0
   },
   "zw": {
@@ -7581,13 +7583,13 @@
     "followersCount": 82,
     "followingCount": 125,
     "createdAt": "2026-04-23T04:11:46.246Z",
-    "rate": 0.2387,
+    "rate": 0.2386,
     "isBot": false,
     "isPrivate": false,
     "displayName": "ブルーロック大好き",
     "avatarUrl": "/uploads/avatars/avatar_35627_1780912785208.webp",
-    "sampledAt": "2026-12-11T12:29:42.830108+00:00",
-    "updatedAt": "2026-12-11T12:29:42.830108+00:00",
+    "sampledAt": "2026-12-11T14:50:33.346313+00:00",
+    "updatedAt": "2026-12-11T14:50:33.346313+00:00",
     "fail_count": 0
   },
   "SPD": {
@@ -8716,13 +8718,13 @@
     "followersCount": 121,
     "followingCount": 120,
     "createdAt": "2026-03-23T02:14:20.510Z",
-    "rate": 0.1789,
+    "rate": 0.1788,
     "isBot": false,
     "isPrivate": false,
     "displayName": "10秒でけりをつける天才子役",
     "avatarUrl": "/uploads/avatars/avatar_18666_1789298726742.webp",
-    "sampledAt": "2026-12-11T12:29:52.824634+00:00",
-    "updatedAt": "2026-12-11T12:29:52.824634+00:00",
+    "sampledAt": "2026-12-11T14:50:43.880325+00:00",
+    "updatedAt": "2026-12-11T14:50:43.880325+00:00",
     "fail_count": 0
   },
   "SDPJ": {
@@ -9759,8 +9761,8 @@
     "isPrivate": false,
     "displayName": "かろEarth【公式】",
     "avatarUrl": "/uploads/avatars/avatar_33198_1794365812495.webp",
-    "sampledAt": "2026-12-11T14:46:34.003373+00:00",
-    "updatedAt": "2026-12-11T14:46:34.003373+00:00",
+    "sampledAt": "2026-12-11T15:01:15.007240+00:00",
+    "updatedAt": "2026-12-11T15:01:15.007240+00:00",
     "fail_count": 0
   },
   "sige06230": {
@@ -9791,8 +9793,8 @@
     "isPrivate": false,
     "displayName": "InterLinkJPN",
     "avatarUrl": "/uploads/avatars/avatar_18260_1774229579858.webp",
-    "sampledAt": "2026-12-11T14:45:45.020229+00:00",
-    "updatedAt": "2026-12-11T14:45:45.020229+00:00",
+    "sampledAt": "2026-12-11T15:02:37.744545+00:00",
+    "updatedAt": "2026-12-11T15:02:37.744545+00:00",
     "fail_count": 0
   },
   "Genshin": {
@@ -9807,8 +9809,8 @@
     "isPrivate": false,
     "displayName": "ち○こデラックス",
     "avatarUrl": "/uploads/avatars/avatar_20629_1774334779781.webp",
-    "sampledAt": "2026-12-11T14:47:47.523357+00:00",
-    "updatedAt": "2026-12-11T14:47:47.523357+00:00",
+    "sampledAt": "2026-12-11T15:02:47.366182+00:00",
+    "updatedAt": "2026-12-11T15:02:47.366182+00:00",
     "fail_count": 0
   },
   "Yuuen": {
@@ -9990,7 +9992,7 @@
   "Sophie_twilight": {
     "userId": "32380",
     "username": "Sophie_twilight",
-    "postsCount": 16047,
+    "postsCount": 16048,
     "followersCount": 131,
     "followingCount": 133,
     "createdAt": "2026-03-28T08:30:42.596Z",
@@ -9999,8 +10001,8 @@
     "isPrivate": false,
     "displayName": "ソフィー・トワイライト",
     "avatarUrl": "/uploads/avatars/avatar_32380_1790883817159.webp",
-    "sampledAt": "2026-12-11T14:45:39.573065+00:00",
-    "updatedAt": "2026-12-11T14:45:39.573065+00:00",
+    "sampledAt": "2026-12-11T15:02:14.678141+00:00",
+    "updatedAt": "2026-12-11T15:02:14.678141+00:00",
     "fail_count": 0
   },
   "koperunikusu": {
@@ -10711,13 +10713,13 @@
     "followersCount": 59,
     "followingCount": 58,
     "createdAt": "2026-03-27T07:11:30.096Z",
-    "rate": 0.1161,
+    "rate": 0.116,
     "isBot": false,
     "isPrivate": false,
     "displayName": "海無隼",
     "avatarUrl": "/uploads/avatars/avatar_30742_1795258036881.webp",
-    "sampledAt": "2026-12-11T12:30:31.843151+00:00",
-    "updatedAt": "2026-12-11T12:30:31.843151+00:00",
+    "sampledAt": "2026-12-11T14:51:23.851363+00:00",
+    "updatedAt": "2026-12-11T14:51:23.851363+00:00",
     "fail_count": 0
   },
   "Lafuyade1112": {
@@ -11385,8 +11387,8 @@
     "isPrivate": false,
     "displayName": "夕暮れ編集室",
     "avatarUrl": "/uploads/avatars/avatar_18417_1774230427787.webp",
-    "sampledAt": "2026-12-11T12:27:30.469997+00:00",
-    "updatedAt": "2026-12-11T12:27:30.469997+00:00",
+    "sampledAt": "2026-12-11T14:48:26.117519+00:00",
+    "updatedAt": "2026-12-11T14:48:26.117519+00:00",
     "fail_count": 0
   },
   "Cunha_Niki_MUN": {
@@ -11401,8 +11403,8 @@
     "isPrivate": false,
     "displayName": "Cunha_Niki_MUN",
     "avatarUrl": "/uploads/avatars/avatar_18983_1774266336167.webp",
-    "sampledAt": "2026-12-11T12:27:32.753534+00:00",
-    "updatedAt": "2026-12-11T12:27:32.753534+00:00",
+    "sampledAt": "2026-12-11T14:48:30.031425+00:00",
+    "updatedAt": "2026-12-11T14:48:30.031425+00:00",
     "fail_count": 0
   },
   "LF": {
@@ -11417,8 +11419,8 @@
     "isPrivate": false,
     "displayName": "LF",
     "avatarUrl": "",
-    "sampledAt": "2026-12-11T12:27:35.591756+00:00",
-    "updatedAt": "2026-12-11T12:27:35.591756+00:00",
+    "sampledAt": "2026-12-11T14:48:31.305971+00:00",
+    "updatedAt": "2026-12-11T14:48:31.305971+00:00",
     "fail_count": 0
   },
   "tokifujp": {
@@ -11449,8 +11451,8 @@
     "isPrivate": false,
     "displayName": "メイフラちゃん",
     "avatarUrl": "/uploads/avatars/avatar_30431_1774590628317.webp",
-    "sampledAt": "2026-12-11T12:27:37.721913+00:00",
-    "updatedAt": "2026-12-11T12:27:37.721913+00:00",
+    "sampledAt": "2026-12-11T14:48:33.638869+00:00",
+    "updatedAt": "2026-12-11T14:48:33.638869+00:00",
     "fail_count": 0
   },
   "wolfrain": {
@@ -11465,8 +11467,8 @@
     "isPrivate": false,
     "displayName": "Яain",
     "avatarUrl": "/uploads/avatars/avatar_19660_1774238149051.webp",
-    "sampledAt": "2026-12-11T12:27:40.331379+00:00",
-    "updatedAt": "2026-12-11T12:27:40.331379+00:00",
+    "sampledAt": "2026-12-11T14:48:36.943440+00:00",
+    "updatedAt": "2026-12-11T14:48:36.943440+00:00",
     "fail_count": 0
   },
   "Make_it_a_Quote": {
@@ -11481,8 +11483,8 @@
     "isPrivate": false,
     "displayName": "Make it a Quote (Non Official)",
     "avatarUrl": "/uploads/avatars/avatar_30610_1778829518121.webp",
-    "sampledAt": "2026-12-11T12:27:42.818505+00:00",
-    "updatedAt": "2026-12-11T12:27:42.818505+00:00",
+    "sampledAt": "2026-12-11T14:48:38.917184+00:00",
+    "updatedAt": "2026-12-11T14:48:38.917184+00:00",
     "fail_count": 0
   },
   "urataro": {
@@ -11512,8 +11514,8 @@
     "isPrivate": false,
     "displayName": "加不",
     "avatarUrl": "/uploads/avatars/avatar_23877_1778507996220.webp",
-    "sampledAt": "2026-12-11T12:27:45.613392+00:00",
-    "updatedAt": "2026-12-11T12:27:45.613392+00:00",
+    "sampledAt": "2026-12-11T14:48:41.462960+00:00",
+    "updatedAt": "2026-12-11T14:48:41.462960+00:00",
     "fail_count": 0
   },
   "sy_fuu_": {
@@ -11528,8 +11530,8 @@
     "isPrivate": false,
     "displayName": "わいえす",
     "avatarUrl": "/uploads/avatars/avatar_22596_1774256393284.webp",
-    "sampledAt": "2026-12-11T12:27:47.764449+00:00",
-    "updatedAt": "2026-12-11T12:27:47.764449+00:00",
+    "sampledAt": "2026-12-11T14:48:43.882587+00:00",
+    "updatedAt": "2026-12-11T14:48:43.882587+00:00",
     "fail_count": 0
   },
   "gonfox_speedrun": {
@@ -11551,17 +11553,17 @@
   "kiseki_unb": {
     "userId": "35624",
     "username": "kiseki_unb",
-    "postsCount": 5373,
+    "postsCount": 5374,
     "followersCount": 38,
     "followingCount": 1,
     "createdAt": "2026-04-22T22:56:06.782Z",
-    "rate": 0.9622,
+    "rate": 0.9624,
     "isBot": true,
     "isPrivate": false,
     "displayName": "奇跡体験！アンビリバボー",
     "avatarUrl": "/uploads/avatars/avatar_35624_1776898766967.webp",
-    "sampledAt": "2026-12-11T14:46:32.188100+00:00",
-    "updatedAt": "2026-12-11T14:46:32.188100+00:00",
+    "sampledAt": "2026-12-11T15:01:03.049868+00:00",
+    "updatedAt": "2026-12-11T15:01:03.049868+00:00",
     "fail_count": 0
   },
   "yotsuba2": {
@@ -11576,8 +11578,8 @@
     "isPrivate": false,
     "displayName": "よつば(サブ)",
     "avatarUrl": "/uploads/avatars/avatar_32319_1774668139257.webp",
-    "sampledAt": "2026-12-11T12:27:50.258194+00:00",
-    "updatedAt": "2026-12-11T12:27:50.258194+00:00",
+    "sampledAt": "2026-12-11T14:48:45.891414+00:00",
+    "updatedAt": "2026-12-11T14:48:45.891414+00:00",
     "fail_count": 0
   },
   "fa_081300": {
@@ -11592,8 +11594,8 @@
     "isPrivate": false,
     "displayName": "ふぁね",
     "avatarUrl": "/uploads/avatars/avatar_22687_1774257843601.webp",
-    "sampledAt": "2026-12-11T12:27:52.883305+00:00",
-    "updatedAt": "2026-12-11T12:27:52.883305+00:00",
+    "sampledAt": "2026-12-11T14:48:49.636714+00:00",
+    "updatedAt": "2026-12-11T14:48:49.636714+00:00",
     "fail_count": 0
   },
   "aomino_umiushi": {
@@ -11608,8 +11610,8 @@
     "isPrivate": false,
     "displayName": "aomino_umiushi",
     "avatarUrl": "/uploads/avatars/avatar_30385_1774618885995.webp",
-    "sampledAt": "2026-12-11T12:27:55.468815+00:00",
-    "updatedAt": "2026-12-11T12:27:55.468815+00:00",
+    "sampledAt": "2026-12-11T14:48:50.743926+00:00",
+    "updatedAt": "2026-12-11T14:48:50.743926+00:00",
     "fail_count": 0
   },
   "TeamYoutube": {
@@ -11624,8 +11626,8 @@
     "isPrivate": false,
     "displayName": "TeamYoutube",
     "avatarUrl": "/uploads/avatars/avatar_29189_1774436391647.webp",
-    "sampledAt": "2026-12-11T12:28:00.580668+00:00",
-    "updatedAt": "2026-12-11T12:28:00.580668+00:00",
+    "sampledAt": "2026-12-11T14:48:56.826112+00:00",
+    "updatedAt": "2026-12-11T14:48:56.826112+00:00",
     "fail_count": 0
   },
   "Lenovo_JP": {
@@ -11640,8 +11642,8 @@
     "isPrivate": false,
     "displayName": "Lenovo Japan",
     "avatarUrl": "/uploads/avatars/avatar_24012_1774269037763.webp",
-    "sampledAt": "2026-12-11T12:28:03.138001+00:00",
-    "updatedAt": "2026-12-11T12:28:03.138001+00:00",
+    "sampledAt": "2026-12-11T14:48:58.461045+00:00",
+    "updatedAt": "2026-12-11T14:48:58.461045+00:00",
     "fail_count": 0
   },
   "shiroko_ginkou": {
@@ -11656,8 +11658,8 @@
     "isPrivate": false,
     "displayName": "シロコちゃん",
     "avatarUrl": "/uploads/avatars/avatar_22459_1774255043609.webp",
-    "sampledAt": "2026-12-11T12:28:05.873071+00:00",
-    "updatedAt": "2026-12-11T12:28:05.873071+00:00",
+    "sampledAt": "2026-12-11T14:49:01.363733+00:00",
+    "updatedAt": "2026-12-11T14:49:01.363733+00:00",
     "fail_count": 0
   },
   "raze": {
@@ -11672,8 +11674,8 @@
     "isPrivate": false,
     "displayName": "らぜ",
     "avatarUrl": "/uploads/avatars/avatar_30259_1774576413959.webp",
-    "sampledAt": "2026-12-11T12:28:08.376109+00:00",
-    "updatedAt": "2026-12-11T12:28:08.376109+00:00",
+    "sampledAt": "2026-12-11T14:49:04.057827+00:00",
+    "updatedAt": "2026-12-11T14:49:04.057827+00:00",
     "fail_count": 0
   },
   "JJK": {
@@ -11688,8 +11690,8 @@
     "isPrivate": false,
     "displayName": "存在しない記憶",
     "avatarUrl": "/uploads/avatars/avatar_20029_1774240508049.webp",
-    "sampledAt": "2026-12-11T12:28:10.625834+00:00",
-    "updatedAt": "2026-12-11T12:28:10.625834+00:00",
+    "sampledAt": "2026-12-11T14:49:06.059374+00:00",
+    "updatedAt": "2026-12-11T14:49:06.059374+00:00",
     "fail_count": 0
   },
   "fu_zatta": {
@@ -11704,8 +11706,8 @@
     "isPrivate": false,
     "displayName": "ふー",
     "avatarUrl": "/uploads/avatars/avatar_22262_1774253375395.webp",
-    "sampledAt": "2026-12-11T12:28:16.013544+00:00",
-    "updatedAt": "2026-12-11T12:28:16.013544+00:00",
+    "sampledAt": "2026-12-11T14:49:10.820931+00:00",
+    "updatedAt": "2026-12-11T14:49:10.820931+00:00",
     "fail_count": 0
   },
   "WohlaufIch": {
@@ -11736,8 +11738,8 @@
     "isPrivate": false,
     "displayName": "momiji_pain",
     "avatarUrl": "/uploads/avatars/avatar_62_1780755774741.webp",
-    "sampledAt": "2026-12-11T12:28:17.858165+00:00",
-    "updatedAt": "2026-12-11T12:28:17.858165+00:00",
+    "sampledAt": "2026-12-11T14:49:13.773498+00:00",
+    "updatedAt": "2026-12-11T14:49:13.773498+00:00",
     "fail_count": 0
   },
   "Kiss_Mark": {
@@ -11752,8 +11754,8 @@
     "isPrivate": false,
     "displayName": "VSinger_Kiss_Mark",
     "avatarUrl": "/uploads/avatars/avatar_29600_1774474810384.webp",
-    "sampledAt": "2026-12-11T12:28:20.521426+00:00",
-    "updatedAt": "2026-12-11T12:28:20.521426+00:00",
+    "sampledAt": "2026-12-11T14:49:16.253976+00:00",
+    "updatedAt": "2026-12-11T14:49:16.253976+00:00",
     "fail_count": 0
   },
   "akutasen": {
@@ -11768,8 +11770,8 @@
     "isPrivate": false,
     "displayName": "akutasen",
     "avatarUrl": "/uploads/avatars/avatar_26578_1774335307238.webp",
-    "sampledAt": "2026-12-11T12:28:22.907675+00:00",
-    "updatedAt": "2026-12-11T12:28:22.907675+00:00",
+    "sampledAt": "2026-12-11T14:49:18.364635+00:00",
+    "updatedAt": "2026-12-11T14:49:18.364635+00:00",
     "fail_count": 0
   },
   "shigeruishiba": {
@@ -11784,8 +11786,8 @@
     "isPrivate": false,
     "displayName": "石破茂",
     "avatarUrl": "/uploads/avatars/avatar_18567_1774231472423.webp",
-    "sampledAt": "2026-12-11T12:28:25.656639+00:00",
-    "updatedAt": "2026-12-11T12:28:25.656639+00:00",
+    "sampledAt": "2026-12-11T14:49:20.755473+00:00",
+    "updatedAt": "2026-12-11T14:49:20.755473+00:00",
     "fail_count": 0
   },
   "polloguff": {
@@ -11815,8 +11817,8 @@
     "isPrivate": false,
     "displayName": "ふぇ",
     "avatarUrl": "/uploads/avatars/avatar_34499_1776469028203.webp",
-    "sampledAt": "2026-12-11T12:28:33.003540+00:00",
-    "updatedAt": "2026-12-11T12:28:33.003540+00:00",
+    "sampledAt": "2026-12-11T14:49:28.503774+00:00",
+    "updatedAt": "2026-12-11T14:49:28.503774+00:00",
     "fail_count": 0
   },
   "cloudflare": {
@@ -11831,8 +11833,8 @@
     "isPrivate": false,
     "displayName": "Cloudflare",
     "avatarUrl": "/uploads/avatars/avatar_18000_1776813105842.webp",
-    "sampledAt": "2026-12-11T12:28:35.254216+00:00",
-    "updatedAt": "2026-12-11T12:28:35.254216+00:00",
+    "sampledAt": "2026-12-11T14:49:31.270992+00:00",
+    "updatedAt": "2026-12-11T14:49:31.270992+00:00",
     "fail_count": 0
   },
   "CPU": {
@@ -11847,8 +11849,8 @@
     "isPrivate": false,
     "displayName": "中央処理装置",
     "avatarUrl": "",
-    "sampledAt": "2026-12-11T12:28:37.997634+00:00",
-    "updatedAt": "2026-12-11T12:28:37.997634+00:00",
+    "sampledAt": "2026-12-11T14:49:33.364362+00:00",
+    "updatedAt": "2026-12-11T14:49:33.364362+00:00",
     "fail_count": 0
   },
   "Bialis": {
@@ -11863,8 +11865,8 @@
     "isPrivate": false,
     "displayName": "ビアリス / Bialis",
     "avatarUrl": "/uploads/avatars/avatar_26680_1774358140701.webp",
-    "sampledAt": "2026-12-11T12:28:41.089368+00:00",
-    "updatedAt": "2026-12-11T12:28:41.089368+00:00",
+    "sampledAt": "2026-12-11T14:49:35.961495+00:00",
+    "updatedAt": "2026-12-11T14:49:35.961495+00:00",
     "fail_count": 0
   },
   "amaskigahonntai": {
@@ -11909,8 +11911,8 @@
     "isPrivate": false,
     "displayName": "あ",
     "avatarUrl": "/uploads/avatars/avatar_18844_1774234475229.webp",
-    "sampledAt": "2026-12-11T12:28:42.729280+00:00",
-    "updatedAt": "2026-12-11T12:28:42.729280+00:00",
+    "sampledAt": "2026-12-11T14:49:38.684504+00:00",
+    "updatedAt": "2026-12-11T14:49:38.684504+00:00",
     "fail_count": 0
   },
   "ffnk": {
@@ -11925,8 +11927,8 @@
     "isPrivate": false,
     "displayName": "フフノキ",
     "avatarUrl": "/uploads/avatars/avatar_27239_1774365033263.webp",
-    "sampledAt": "2026-12-11T12:28:45.328672+00:00",
-    "updatedAt": "2026-12-11T12:28:45.328672+00:00",
+    "sampledAt": "2026-12-11T14:49:40.877639+00:00",
+    "updatedAt": "2026-12-11T14:49:40.877639+00:00",
     "fail_count": 0
   },
   "fjfj": {
@@ -12005,8 +12007,8 @@
     "isPrivate": false,
     "displayName": "nuviralda",
     "avatarUrl": "/uploads/avatars/avatar_20163_1775427454365.webp",
-    "sampledAt": "2026-12-11T12:28:47.775639+00:00",
-    "updatedAt": "2026-12-11T12:28:47.775639+00:00",
+    "sampledAt": "2026-12-11T14:49:43.732569+00:00",
+    "updatedAt": "2026-12-11T14:49:43.732569+00:00",
     "fail_count": 0
   },
   "hyoutas": {
@@ -12021,8 +12023,8 @@
     "isPrivate": false,
     "displayName": "飄太（ひょうた）",
     "avatarUrl": "/uploads/avatars/avatar_35017_1776519598595.webp",
-    "sampledAt": "2026-12-11T12:28:50.565149+00:00",
-    "updatedAt": "2026-12-11T12:28:50.565149+00:00",
+    "sampledAt": "2026-12-11T14:49:46.296251+00:00",
+    "updatedAt": "2026-12-11T14:49:46.296251+00:00",
     "fail_count": 0
   },
   "Omoti_Fox": {
@@ -12037,8 +12039,8 @@
     "isPrivate": false,
     "displayName": "キツネのお餅@ゆっくり実況者",
     "avatarUrl": "/uploads/avatars/avatar_34454_1776459833559.webp",
-    "sampledAt": "2026-12-11T12:28:52.915003+00:00",
-    "updatedAt": "2026-12-11T12:28:52.915003+00:00",
+    "sampledAt": "2026-12-11T14:49:48.539940+00:00",
+    "updatedAt": "2026-12-11T14:49:48.539940+00:00",
     "fail_count": 0
   },
   "pureisu_dotto": {
@@ -12084,8 +12086,8 @@
     "isPrivate": false,
     "displayName": "偽よねごね",
     "avatarUrl": "/uploads/avatars/avatar_27119_1774358019969.webp",
-    "sampledAt": "2026-12-11T12:29:00.384282+00:00",
-    "updatedAt": "2026-12-11T12:29:00.384282+00:00",
+    "sampledAt": "2026-12-11T14:49:53.638616+00:00",
+    "updatedAt": "2026-12-11T14:49:53.638616+00:00",
     "fail_count": 0
   },
   "Frkk_neo": {
@@ -12100,8 +12102,8 @@
     "isPrivate": false,
     "displayName": "寿司neo",
     "avatarUrl": "/uploads/avatars/avatar_18922_1774233990303.webp",
-    "sampledAt": "2026-12-11T12:29:05.341718+00:00",
-    "updatedAt": "2026-12-11T12:29:05.341718+00:00",
+    "sampledAt": "2026-12-11T14:49:55.968581+00:00",
+    "updatedAt": "2026-12-11T14:49:55.968581+00:00",
     "fail_count": 0
   },
   "UN_NERV": {
@@ -12116,8 +12118,8 @@
     "isPrivate": false,
     "displayName": "特務機関NERV(unofficial)",
     "avatarUrl": "/uploads/avatars/avatar_32878_1774765580013.webp",
-    "sampledAt": "2026-12-11T12:29:07.720838+00:00",
-    "updatedAt": "2026-12-11T12:29:07.720838+00:00",
+    "sampledAt": "2026-12-11T14:49:58.917978+00:00",
+    "updatedAt": "2026-12-11T14:49:58.917978+00:00",
     "fail_count": 0
   },
   "mafu": {
@@ -12196,8 +12198,8 @@
     "isPrivate": false,
     "displayName": "泡沫の館【ホラゲーゆっくり】",
     "avatarUrl": "/uploads/avatars/avatar_34364_1776433747344.webp",
-    "sampledAt": "2026-12-11T12:29:10.443660+00:00",
-    "updatedAt": "2026-12-11T12:29:10.443660+00:00",
+    "sampledAt": "2026-12-11T14:50:01.368830+00:00",
+    "updatedAt": "2026-12-11T14:50:01.368830+00:00",
     "fail_count": 0
   },
   "hisatyu": {
@@ -12212,8 +12214,8 @@
     "isPrivate": false,
     "displayName": "石井久雄",
     "avatarUrl": "/uploads/avatars/avatar_32442_1774708541844.webp",
-    "sampledAt": "2026-12-11T12:29:15.344509+00:00",
-    "updatedAt": "2026-12-11T12:29:15.344509+00:00",
+    "sampledAt": "2026-12-11T14:50:06.269228+00:00",
+    "updatedAt": "2026-12-11T14:50:06.269228+00:00",
     "fail_count": 0
   },
   "chikuna": {
@@ -12228,8 +12230,8 @@
     "isPrivate": false,
     "displayName": "清水Liff竹菜",
     "avatarUrl": "/uploads/avatars/avatar_20407_1774242562413.webp",
-    "sampledAt": "2026-12-11T12:29:17.778733+00:00",
-    "updatedAt": "2026-12-11T12:29:17.778733+00:00",
+    "sampledAt": "2026-12-11T14:50:09.366593+00:00",
+    "updatedAt": "2026-12-11T14:50:09.366593+00:00",
     "fail_count": 0
   },
   "ykfred_599": {
@@ -12244,8 +12246,8 @@
     "isPrivate": false,
     "displayName": "ゆっくりFred(のんびり屋)",
     "avatarUrl": "/uploads/avatars/avatar_1021_1774228510635.webp",
-    "sampledAt": "2026-12-11T12:29:20.235744+00:00",
-    "updatedAt": "2026-12-11T12:29:20.235744+00:00",
+    "sampledAt": "2026-12-11T14:50:11.129250+00:00",
+    "updatedAt": "2026-12-11T14:50:11.129250+00:00",
     "fail_count": 0
   },
   "USA_Official": {
@@ -12260,8 +12262,8 @@
     "isPrivate": false,
     "displayName": "USA_Official",
     "avatarUrl": "/uploads/avatars/avatar_20206_1774312560081.webp",
-    "sampledAt": "2026-12-11T12:29:25.307431+00:00",
-    "updatedAt": "2026-12-11T12:29:25.307431+00:00",
+    "sampledAt": "2026-12-11T14:50:15.865975+00:00",
+    "updatedAt": "2026-12-11T14:50:15.865975+00:00",
     "fail_count": 0
   },
   "NC": {
@@ -12276,8 +12278,8 @@
     "isPrivate": false,
     "displayName": "PepsiOuO@Fynexs99",
     "avatarUrl": "/uploads/avatars/avatar_64_1773904044020.webp",
-    "sampledAt": "2026-12-11T12:29:27.793737+00:00",
-    "updatedAt": "2026-12-11T12:29:27.793737+00:00",
+    "sampledAt": "2026-12-11T14:50:18.746483+00:00",
+    "updatedAt": "2026-12-11T14:50:18.746483+00:00",
     "fail_count": 0
   },
   "Fit": {
@@ -12308,8 +12310,8 @@
     "isPrivate": false,
     "displayName": "ねむねむなとーふ",
     "avatarUrl": "/uploads/avatars/avatar_34097_1775871858419.webp",
-    "sampledAt": "2026-12-11T12:29:30.265015+00:00",
-    "updatedAt": "2026-12-11T12:29:30.265015+00:00",
+    "sampledAt": "2026-12-11T14:50:20.934010+00:00",
+    "updatedAt": "2026-12-11T14:50:20.934010+00:00",
     "fail_count": 0
   },
   "v7": {
@@ -12324,8 +12326,8 @@
     "isPrivate": false,
     "displayName": "亮",
     "avatarUrl": "/uploads/avatars/avatar_28030_1774410848251.webp",
-    "sampledAt": "2026-12-11T12:29:32.778977+00:00",
-    "updatedAt": "2026-12-11T12:29:32.778977+00:00",
+    "sampledAt": "2026-12-11T14:50:23.710007+00:00",
+    "updatedAt": "2026-12-11T14:50:23.710007+00:00",
     "fail_count": 0
   },
   "Funny_not_Gay": {
@@ -12355,8 +12357,8 @@
     "isPrivate": false,
     "displayName": "fusuke",
     "avatarUrl": "/uploads/avatars/avatar_22867_1774356704902.webp",
-    "sampledAt": "2026-12-11T12:29:35.284195+00:00",
-    "updatedAt": "2026-12-11T12:29:35.284195+00:00",
+    "sampledAt": "2026-12-11T14:50:26.546837+00:00",
+    "updatedAt": "2026-12-11T14:50:26.546837+00:00",
     "fail_count": 0
   },
   "zibasan": {
@@ -12371,8 +12373,8 @@
     "isPrivate": false,
     "displayName": "じば",
     "avatarUrl": "/uploads/avatars/avatar_18360_1774230197591.webp",
-    "sampledAt": "2026-12-11T12:29:40.286612+00:00",
-    "updatedAt": "2026-12-11T12:29:40.286612+00:00",
+    "sampledAt": "2026-12-11T14:50:30.982834+00:00",
+    "updatedAt": "2026-12-11T14:50:30.982834+00:00",
     "fail_count": 0
   },
   "Esfondole": {
@@ -12387,8 +12389,8 @@
     "isPrivate": false,
     "displayName": "コンドル/Esfondole",
     "avatarUrl": "/uploads/avatars/avatar_22992_1774260953724.webp",
-    "sampledAt": "2026-12-11T12:29:45.309325+00:00",
-    "updatedAt": "2026-12-11T12:29:45.309325+00:00",
+    "sampledAt": "2026-12-11T14:50:36.384644+00:00",
+    "updatedAt": "2026-12-11T14:50:36.384644+00:00",
     "fail_count": 0
   },
   "sunshigu": {
@@ -12403,8 +12405,8 @@
     "isPrivate": false,
     "displayName": "sunshigu",
     "avatarUrl": "",
-    "sampledAt": "2026-12-11T12:29:47.785624+00:00",
-    "updatedAt": "2026-12-11T12:29:47.785624+00:00",
+    "sampledAt": "2026-12-11T14:50:38.602330+00:00",
+    "updatedAt": "2026-12-11T14:50:38.602330+00:00",
     "fail_count": 0
   },
   "csrf": {
@@ -12419,8 +12421,8 @@
     "isPrivate": false,
     "displayName": "鹿原",
     "avatarUrl": "/uploads/avatars/avatar_17615_1774202983510.webp",
-    "sampledAt": "2026-12-11T12:29:50.273804+00:00",
-    "updatedAt": "2026-12-11T12:29:50.273804+00:00",
+    "sampledAt": "2026-12-11T14:50:41.258377+00:00",
+    "updatedAt": "2026-12-11T14:50:41.258377+00:00",
     "fail_count": 0
   },
   "cshap_daisuki": {
@@ -12451,8 +12453,8 @@
     "isPrivate": false,
     "displayName": "cofus",
     "avatarUrl": "/uploads/avatars/avatar_21518_1774247581282.webp",
-    "sampledAt": "2026-12-11T12:29:55.532219+00:00",
-    "updatedAt": "2026-12-11T12:29:55.532219+00:00",
+    "sampledAt": "2026-12-11T14:50:46.353358+00:00",
+    "updatedAt": "2026-12-11T14:50:46.353358+00:00",
     "fail_count": 0
   },
   "marui_alfa": {
@@ -12467,8 +12469,8 @@
     "isPrivate": false,
     "displayName": "*#marui#α",
     "avatarUrl": "/uploads/avatars/avatar_21671_1774788167952.webp",
-    "sampledAt": "2026-12-11T12:29:57.896087+00:00",
-    "updatedAt": "2026-12-11T12:29:57.896087+00:00",
+    "sampledAt": "2026-12-11T14:50:48.501245+00:00",
+    "updatedAt": "2026-12-11T14:50:48.501245+00:00",
     "fail_count": 0
   },
   "SovietUnion": {
@@ -12483,8 +12485,8 @@
     "isPrivate": false,
     "displayName": "Government of USSR ☭",
     "avatarUrl": "/uploads/avatars/avatar_25605_1774425431920.webp",
-    "sampledAt": "2026-12-11T12:30:00.215292+00:00",
-    "updatedAt": "2026-12-11T12:30:00.215292+00:00",
+    "sampledAt": "2026-12-11T14:50:51.590934+00:00",
+    "updatedAt": "2026-12-11T14:50:51.590934+00:00",
     "fail_count": 0
   },
   "shunfn": {
@@ -12499,8 +12501,8 @@
     "isPrivate": false,
     "displayName": "exv shun!",
     "avatarUrl": "/uploads/avatars/avatar_31636_1774619202741.webp",
-    "sampledAt": "2026-12-11T12:30:02.799621+00:00",
-    "updatedAt": "2026-12-11T12:30:02.799621+00:00",
+    "sampledAt": "2026-12-11T14:50:53.562013+00:00",
+    "updatedAt": "2026-12-11T14:50:53.562013+00:00",
     "fail_count": 0
   },
   "hagehage": {
@@ -12515,8 +12517,8 @@
     "isPrivate": false,
     "displayName": "hagehage",
     "avatarUrl": "/uploads/avatars/avatar_21667_1774249309172.webp",
-    "sampledAt": "2026-12-11T12:30:13.329196+00:00",
-    "updatedAt": "2026-12-11T12:30:13.329196+00:00",
+    "sampledAt": "2026-12-11T14:51:03.796336+00:00",
+    "updatedAt": "2026-12-11T14:51:03.796336+00:00",
     "fail_count": 0
   },
   "IFx": {
@@ -12579,8 +12581,8 @@
     "isPrivate": false,
     "displayName": "ぷりんとえふ(*ptr);",
     "avatarUrl": "/uploads/avatars/avatar_33118_1774883352344.webp",
-    "sampledAt": "2026-12-11T12:30:18.160696+00:00",
-    "updatedAt": "2026-12-11T12:30:18.160696+00:00",
+    "sampledAt": "2026-12-11T14:51:08.248264+00:00",
+    "updatedAt": "2026-12-11T14:51:08.248264+00:00",
     "fail_count": 0
   },
   "future_memory2": {
@@ -12595,8 +12597,8 @@
     "isPrivate": false,
     "displayName": "ふゅーちゃーめもりー",
     "avatarUrl": "/uploads/avatars/avatar_33461_1775326870703.webp",
-    "sampledAt": "2026-12-11T12:30:23.176301+00:00",
-    "updatedAt": "2026-12-11T12:30:23.176301+00:00",
+    "sampledAt": "2026-12-11T14:51:13.837422+00:00",
+    "updatedAt": "2026-12-11T14:51:13.837422+00:00",
     "fail_count": 0
   },
   "misterX": {
@@ -12611,8 +12613,8 @@
     "isPrivate": false,
     "displayName": "misterX",
     "avatarUrl": "/uploads/avatars/avatar_24446_1774443213941.webp",
-    "sampledAt": "2026-12-11T12:30:25.608583+00:00",
-    "updatedAt": "2026-12-11T12:30:25.608583+00:00",
+    "sampledAt": "2026-12-11T14:51:15.885623+00:00",
+    "updatedAt": "2026-12-11T14:51:15.885623+00:00",
     "fail_count": 0
   },
   "eFootball": {
@@ -12627,8 +12629,8 @@
     "isPrivate": false,
     "displayName": "eFootball",
     "avatarUrl": "/uploads/avatars/avatar_25296_1774692846848.webp",
-    "sampledAt": "2026-12-11T12:30:28.845975+00:00",
-    "updatedAt": "2026-12-11T12:30:28.845975+00:00",
+    "sampledAt": "2026-12-11T14:51:18.806116+00:00",
+    "updatedAt": "2026-12-11T14:51:18.806116+00:00",
     "fail_count": 0
   },
   "sherry_4869": {
@@ -12658,8 +12660,8 @@
     "isPrivate": false,
     "displayName": "アズ/AS",
     "avatarUrl": "/uploads/avatars/avatar_25257_1774295573429.webp",
-    "sampledAt": "2026-12-11T12:30:30.301831+00:00",
-    "updatedAt": "2026-12-11T12:30:30.301831+00:00",
+    "sampledAt": "2026-12-11T14:51:20.859610+00:00",
+    "updatedAt": "2026-12-11T14:51:20.859610+00:00",
     "fail_count": 0
   },
   "synthe_tics": {
@@ -12674,8 +12676,8 @@
     "isPrivate": false,
     "displayName": "シンセティクス",
     "avatarUrl": "/uploads/avatars/avatar_22501_1774255392841.webp",
-    "sampledAt": "2026-12-11T12:30:33.066392+00:00",
-    "updatedAt": "2026-12-11T12:30:33.066392+00:00",
+    "sampledAt": "2026-12-11T14:51:26.550059+00:00",
+    "updatedAt": "2026-12-11T14:51:26.550059+00:00",
     "fail_count": 0
   },
   "Zyntric": {
@@ -12690,8 +12692,8 @@
     "isPrivate": false,
     "displayName": "Chibuki_PC",
     "avatarUrl": "/uploads/avatars/avatar_23787_1774267170944.webp",
-    "sampledAt": "2026-12-11T12:30:35.513727+00:00",
-    "updatedAt": "2026-12-11T12:30:35.513727+00:00",
+    "sampledAt": "2026-12-11T14:51:28.681707+00:00",
+    "updatedAt": "2026-12-11T14:51:28.681707+00:00",
     "fail_count": 0
   },
   "FutherMocker": {
@@ -12706,8 +12708,8 @@
     "isPrivate": false,
     "displayName": "FutherMocker",
     "avatarUrl": "/uploads/avatars/avatar_30041_1774546431558.webp",
-    "sampledAt": "2026-12-11T12:30:38.894730+00:00",
-    "updatedAt": "2026-12-11T12:30:38.894730+00:00",
+    "sampledAt": "2026-12-11T14:51:30.788682+00:00",
+    "updatedAt": "2026-12-11T14:51:30.788682+00:00",
     "fail_count": 0
   },
   "gotoh": {
@@ -12722,8 +12724,8 @@
     "isPrivate": false,
     "displayName": "後藤ひとり マジで本物",
     "avatarUrl": "/uploads/avatars/avatar_37515_1784123327865.webp",
-    "sampledAt": "2026-12-11T12:35:31.403715+00:00",
-    "updatedAt": "2026-12-11T12:35:31.403715+00:00",
+    "sampledAt": "2026-12-11T14:56:14.176450+00:00",
+    "updatedAt": "2026-12-11T14:56:14.176450+00:00",
     "fail_count": 0
   },
   "RG": {
@@ -12769,8 +12771,8 @@
     "isPrivate": false,
     "displayName": "鵶壺壺",
     "avatarUrl": "/uploads/avatars/avatar_18927_1774237677907.webp",
-    "sampledAt": "2026-12-11T12:30:42.817218+00:00",
-    "updatedAt": "2026-12-11T12:30:42.817218+00:00",
+    "sampledAt": "2026-12-11T14:51:36.502577+00:00",
+    "updatedAt": "2026-12-11T14:51:36.502577+00:00",
     "fail_count": 0
   },
   "GGT": {
@@ -12785,8 +12787,8 @@
     "isPrivate": false,
     "displayName": "かぜねこ@目指せ1万",
     "avatarUrl": "/uploads/avatars/avatar_20712_1774269893190.webp",
-    "sampledAt": "2026-12-11T12:30:47.832281+00:00",
-    "updatedAt": "2026-12-11T12:30:47.832281+00:00",
+    "sampledAt": "2026-12-11T14:51:41.270972+00:00",
+    "updatedAt": "2026-12-11T14:51:41.270972+00:00",
     "fail_count": 0
   },
   "poporin": {
@@ -12817,8 +12819,8 @@
     "isPrivate": false,
     "displayName": "五条悟",
     "avatarUrl": "/uploads/avatars/avatar_25311_1774306333055.webp",
-    "sampledAt": "2026-12-11T12:30:50.645918+00:00",
-    "updatedAt": "2026-12-11T12:30:50.645918+00:00",
+    "sampledAt": "2026-12-11T14:51:43.291162+00:00",
+    "updatedAt": "2026-12-11T14:51:43.291162+00:00",
     "fail_count": 0
   },
   "sngw": {
@@ -12833,8 +12835,8 @@
     "isPrivate": false,
     "displayName": "砂川",
     "avatarUrl": "/uploads/avatars/avatar_29163_1789167723710.webp",
-    "sampledAt": "2026-12-11T12:30:53.097610+00:00",
-    "updatedAt": "2026-12-11T12:30:53.097610+00:00",
+    "sampledAt": "2026-12-11T14:55:11.539951+00:00",
+    "updatedAt": "2026-12-11T14:55:11.539951+00:00",
     "fail_count": 0
   },
   "GOTtukimi": {
@@ -12849,8 +12851,8 @@
     "isPrivate": false,
     "displayName": "ライト",
     "avatarUrl": "/uploads/avatars/avatar_22946_1774260577016.webp",
-    "sampledAt": "2026-12-11T12:30:58.140233+00:00",
-    "updatedAt": "2026-12-11T12:30:58.140233+00:00",
+    "sampledAt": "2026-12-11T14:55:17.363570+00:00",
+    "updatedAt": "2026-12-11T14:55:17.363570+00:00",
     "fail_count": 0
   },
   "gogo": {
@@ -12865,8 +12867,8 @@
     "isPrivate": false,
     "displayName": "gogo",
     "avatarUrl": "/uploads/avatars/avatar_21414_1774247050968.webp",
-    "sampledAt": "2026-12-11T12:31:00.924009+00:00",
-    "updatedAt": "2026-12-11T12:31:00.924009+00:00",
+    "sampledAt": "2026-12-11T14:55:19.397085+00:00",
+    "updatedAt": "2026-12-11T14:55:19.397085+00:00",
     "fail_count": 0
   },
   "Tokoyogoto_777": {
@@ -12881,8 +12883,8 @@
     "isPrivate": false,
     "displayName": "常世",
     "avatarUrl": "/uploads/avatars/avatar_133_1775139169940.webp",
-    "sampledAt": "2026-12-11T12:31:03.276834+00:00",
-    "updatedAt": "2026-12-11T12:31:03.276834+00:00",
+    "sampledAt": "2026-12-11T14:55:21.889561+00:00",
+    "updatedAt": "2026-12-11T14:55:21.889561+00:00",
     "fail_count": 0
   },
   "gov_online": {
@@ -12897,8 +12899,8 @@
     "isPrivate": false,
     "displayName": "政府広報オフライン",
     "avatarUrl": "/uploads/avatars/avatar_26602_1775561742859.webp",
-    "sampledAt": "2026-12-11T12:31:05.825194+00:00",
-    "updatedAt": "2026-12-11T12:31:05.825194+00:00",
+    "sampledAt": "2026-12-11T14:55:23.963215+00:00",
+    "updatedAt": "2026-12-11T14:55:23.963215+00:00",
     "fail_count": 0
   },
   "MEGa": {
@@ -12913,8 +12915,8 @@
     "isPrivate": false,
     "displayName": "めが",
     "avatarUrl": "/uploads/avatars/avatar_1173_1774252562425.webp",
-    "sampledAt": "2026-12-11T12:31:08.295823+00:00",
-    "updatedAt": "2026-12-11T12:31:08.295823+00:00",
+    "sampledAt": "2026-12-11T14:55:27.853151+00:00",
+    "updatedAt": "2026-12-11T14:55:27.853151+00:00",
     "fail_count": 0
   },
   "GoogleJP": {
@@ -12929,8 +12931,8 @@
     "isPrivate": false,
     "displayName": "みせしゅ@緑刃応援隊",
     "avatarUrl": "/uploads/avatars/avatar_26636_1774337973780.webp",
-    "sampledAt": "2026-12-11T12:34:53.304532+00:00",
-    "updatedAt": "2026-12-11T12:34:53.304532+00:00",
+    "sampledAt": "2026-12-11T14:55:31.776157+00:00",
+    "updatedAt": "2026-12-11T14:55:31.776157+00:00",
     "fail_count": 0
   },
   "kingk_ru_lu": {
@@ -12945,8 +12947,8 @@
     "isPrivate": false,
     "displayName": "キングク　ルール",
     "avatarUrl": "/uploads/avatars/avatar_179_1774254784653.webp",
-    "sampledAt": "2026-12-11T12:34:55.941593+00:00",
-    "updatedAt": "2026-12-11T12:34:55.941593+00:00",
+    "sampledAt": "2026-12-11T14:55:34.799991+00:00",
+    "updatedAt": "2026-12-11T14:55:34.799991+00:00",
     "fail_count": 0
   },
   "Oumugaioumugai": {
@@ -12961,8 +12963,8 @@
     "isPrivate": false,
     "displayName": "鸚鵡貝オウムガイ",
     "avatarUrl": "/uploads/avatars/avatar_25507_1774314678035.webp",
-    "sampledAt": "2026-12-11T12:34:58.369777+00:00",
-    "updatedAt": "2026-12-11T12:34:58.369777+00:00",
+    "sampledAt": "2026-12-11T14:55:36.728248+00:00",
+    "updatedAt": "2026-12-11T14:55:36.728248+00:00",
     "fail_count": 0
   },
   "amgozenkun1228": {
@@ -12993,8 +12995,8 @@
     "isPrivate": false,
     "displayName": "ゆら🇯🇵",
     "avatarUrl": "/uploads/avatars/avatar_32_1773878363167.webp",
-    "sampledAt": "2026-12-11T12:35:00.888296+00:00",
-    "updatedAt": "2026-12-11T12:35:00.888296+00:00",
+    "sampledAt": "2026-12-11T14:55:39.551328+00:00",
+    "updatedAt": "2026-12-11T14:55:39.551328+00:00",
     "fail_count": 0
   },
   "Regi_1313": {
@@ -13009,8 +13011,8 @@
     "isPrivate": false,
     "displayName": "regi_1313",
     "avatarUrl": "/uploads/avatars/avatar_32926_1774861233508.webp",
-    "sampledAt": "2026-12-11T12:35:05.970193+00:00",
-    "updatedAt": "2026-12-11T12:35:05.970193+00:00",
+    "sampledAt": "2026-12-11T14:55:44.127525+00:00",
+    "updatedAt": "2026-12-11T14:55:44.127525+00:00",
     "fail_count": 0
   },
   "Harumaking_0711": {
@@ -13025,8 +13027,8 @@
     "isPrivate": false,
     "displayName": "はるまき",
     "avatarUrl": "https://cdn.discordapp.com/avatars/1279127389124694086/1e36b3eb79e2a75995d36c4b8621d07c.png",
-    "sampledAt": "2026-12-11T12:38:28.674873+00:00",
-    "updatedAt": "2026-12-11T12:38:28.674873+00:00",
+    "sampledAt": "2026-12-11T14:59:07.507186+00:00",
+    "updatedAt": "2026-12-11T14:59:07.507186+00:00",
     "fail_count": 0
   },
   "Suminaga_ruto": {
@@ -13056,8 +13058,8 @@
     "isPrivate": false,
     "displayName": "トゥントゥントゥンサフールのたこ焼きASMR動画待ってます。",
     "avatarUrl": "/uploads/avatars/avatar_32345_1774677991501.webp",
-    "sampledAt": "2026-12-11T12:35:08.920187+00:00",
-    "updatedAt": "2026-12-11T12:35:08.920187+00:00",
+    "sampledAt": "2026-12-11T14:55:47.110295+00:00",
+    "updatedAt": "2026-12-11T14:55:47.110295+00:00",
     "fail_count": 0
   },
   "Arig": {
@@ -13072,8 +13074,8 @@
     "isPrivate": false,
     "displayName": "Ærig",
     "avatarUrl": "/uploads/avatars/avatar_30119_1774566745668.webp",
-    "sampledAt": "2026-12-11T12:35:11.225664+00:00",
-    "updatedAt": "2026-12-11T12:35:11.225664+00:00",
+    "sampledAt": "2026-12-11T14:55:51.393622+00:00",
+    "updatedAt": "2026-12-11T14:55:51.393622+00:00",
     "fail_count": 0
   },
   "Opera_RX7": {
@@ -13088,8 +13090,8 @@
     "isPrivate": false,
     "displayName": "おぺら",
     "avatarUrl": "/uploads/avatars/avatar_18547_1789897382372.webp",
-    "sampledAt": "2026-12-11T12:35:15.880331+00:00",
-    "updatedAt": "2026-12-11T12:35:15.880331+00:00",
+    "sampledAt": "2026-12-11T14:55:58.891245+00:00",
+    "updatedAt": "2026-12-11T14:55:58.891245+00:00",
     "fail_count": 0
   },
   "ha_go": {
@@ -13104,8 +13106,8 @@
     "isPrivate": false,
     "displayName": "九五式軽戦車",
     "avatarUrl": "/uploads/avatars/avatar_25844_1774320091478.webp",
-    "sampledAt": "2026-12-11T12:35:18.542325+00:00",
-    "updatedAt": "2026-12-11T12:35:18.542325+00:00",
+    "sampledAt": "2026-12-11T14:56:01.564116+00:00",
+    "updatedAt": "2026-12-11T14:56:01.564116+00:00",
     "fail_count": 0
   },
   "himegamimogu": {
@@ -13120,8 +13122,8 @@
     "isPrivate": false,
     "displayName": "himegamimogu",
     "avatarUrl": "/uploads/avatars/avatar_34605_1777023814763.webp",
-    "sampledAt": "2026-12-11T12:35:20.856921+00:00",
-    "updatedAt": "2026-12-11T12:35:20.856921+00:00",
+    "sampledAt": "2026-12-11T14:56:04.064746+00:00",
+    "updatedAt": "2026-12-11T14:56:04.064746+00:00",
     "fail_count": 0
   },
   "Kagawa": {
@@ -13136,8 +13138,8 @@
     "isPrivate": false,
     "displayName": "あ",
     "avatarUrl": "/uploads/avatars/avatar_23454_1777708379150.webp",
-    "sampledAt": "2026-12-11T12:35:23.406162+00:00",
-    "updatedAt": "2026-12-11T12:35:23.406162+00:00",
+    "sampledAt": "2026-12-11T14:56:06.999064+00:00",
+    "updatedAt": "2026-12-11T14:56:06.999064+00:00",
     "fail_count": 0
   },
   "n7g1": {
@@ -13152,8 +13154,8 @@
     "isPrivate": false,
     "displayName": "n7g1",
     "avatarUrl": "/uploads/avatars/avatar_902_1774321914456.webp",
-    "sampledAt": "2026-12-11T12:35:28.407848+00:00",
-    "updatedAt": "2026-12-11T12:35:28.407848+00:00",
+    "sampledAt": "2026-12-11T14:56:12.137702+00:00",
+    "updatedAt": "2026-12-11T14:56:12.137702+00:00",
     "fail_count": 0
   },
   "eiga_27": {
@@ -13168,8 +13170,8 @@
     "isPrivate": false,
     "displayName": "映画泥棒",
     "avatarUrl": "/uploads/avatars/avatar_36121_1777938173063.webp",
-    "sampledAt": "2026-12-11T12:35:35.815095+00:00",
-    "updatedAt": "2026-12-11T12:35:35.815095+00:00",
+    "sampledAt": "2026-12-11T14:56:18.855473+00:00",
+    "updatedAt": "2026-12-11T14:56:18.855473+00:00",
     "fail_count": 0
   },
   "SuIHaN_gama_SSR": {
@@ -13184,8 +13186,8 @@
     "isPrivate": false,
     "displayName": "炊飯ガマ",
     "avatarUrl": "/uploads/avatars/avatar_22510_1783769208639.webp",
-    "sampledAt": "2026-12-11T12:35:40.889794+00:00",
-    "updatedAt": "2026-12-11T12:35:40.889794+00:00",
+    "sampledAt": "2026-12-11T14:56:24.080541+00:00",
+    "updatedAt": "2026-12-11T14:56:24.080541+00:00",
     "fail_count": 0
   },
   "pg1227": {
@@ -13200,8 +13202,8 @@
     "isPrivate": false,
     "displayName": "瑞西",
     "avatarUrl": "/uploads/avatars/avatar_22122_1774254942541.webp",
-    "sampledAt": "2026-12-11T12:35:43.637084+00:00",
-    "updatedAt": "2026-12-11T12:35:43.637084+00:00",
+    "sampledAt": "2026-12-11T14:56:26.525496+00:00",
+    "updatedAt": "2026-12-11T14:56:26.525496+00:00",
     "fail_count": 0
   },
   "810100081": {
@@ -13216,8 +13218,8 @@
     "isPrivate": false,
     "displayName": "野獣先輩",
     "avatarUrl": "/uploads/avatars/avatar_437_1774321125179.webp",
-    "sampledAt": "2026-12-11T12:35:45.836952+00:00",
-    "updatedAt": "2026-12-11T12:35:45.836952+00:00",
+    "sampledAt": "2026-12-11T14:56:29.203130+00:00",
+    "updatedAt": "2026-12-11T14:56:29.203130+00:00",
     "fail_count": 0
   },
   "nanatonagano_ko": {
@@ -13232,8 +13234,8 @@
     "isPrivate": false,
     "displayName": "ナナと長野@公式",
     "avatarUrl": "",
-    "sampledAt": "2026-12-11T12:35:50.955818+00:00",
-    "updatedAt": "2026-12-11T12:35:50.955818+00:00",
+    "sampledAt": "2026-12-11T14:56:34.326433+00:00",
+    "updatedAt": "2026-12-11T14:56:34.326433+00:00",
     "fail_count": 0
   },
   "kisaragi5109": {
@@ -13248,8 +13250,8 @@
     "isPrivate": false,
     "displayName": "#2月のぼっち《如月れい》",
     "avatarUrl": "/uploads/avatars/avatar_35169_1776553889374.webp",
-    "sampledAt": "2026-12-11T12:35:55.938148+00:00",
-    "updatedAt": "2026-12-11T12:35:55.938148+00:00",
+    "sampledAt": "2026-12-11T14:56:38.987676+00:00",
+    "updatedAt": "2026-12-11T14:56:38.987676+00:00",
     "fail_count": 0
   },
   "satoru_gojo": {
@@ -13264,8 +13266,8 @@
     "isPrivate": false,
     "displayName": "五条悟",
     "avatarUrl": "/uploads/avatars/avatar_23334_1775489180130.webp",
-    "sampledAt": "2026-12-11T12:35:58.420376+00:00",
-    "updatedAt": "2026-12-11T12:35:58.420376+00:00",
+    "sampledAt": "2026-12-11T14:56:41.551474+00:00",
+    "updatedAt": "2026-12-11T14:56:41.551474+00:00",
     "fail_count": 0
   },
   "gonzou_tanaka": {
@@ -13280,8 +13282,8 @@
     "isPrivate": false,
     "displayName": "田中権蔵",
     "avatarUrl": "",
-    "sampledAt": "2026-12-11T12:36:02.097502+00:00",
-    "updatedAt": "2026-12-11T12:36:02.097502+00:00",
+    "sampledAt": "2026-12-11T14:56:44.410115+00:00",
+    "updatedAt": "2026-12-11T14:56:44.410115+00:00",
     "fail_count": 0
   },
   "Rozeringo": {
@@ -13291,13 +13293,13 @@
     "followersCount": 46,
     "followingCount": 7,
     "createdAt": "2026-03-23T03:07:41.341Z",
-    "rate": 0.0078,
+    "rate": 0.0077,
     "isBot": false,
     "isPrivate": false,
     "displayName": "ろぜりんご",
     "avatarUrl": "/uploads/avatars/avatar_19240_1774411376253.webp",
-    "sampledAt": "2026-12-11T12:36:03.505798+00:00",
-    "updatedAt": "2026-12-11T12:36:03.505798+00:00",
+    "sampledAt": "2026-12-11T14:56:46.517072+00:00",
+    "updatedAt": "2026-12-11T14:56:46.517072+00:00",
     "fail_count": 0
   },
   "gomi53": {
@@ -13327,8 +13329,8 @@
     "isPrivate": false,
     "displayName": "ろきしー",
     "avatarUrl": "/uploads/avatars/avatar_22597_1774257102499.webp",
-    "sampledAt": "2026-12-11T12:36:05.946591+00:00",
-    "updatedAt": "2026-12-11T12:36:05.946591+00:00",
+    "sampledAt": "2026-12-11T14:56:49.091593+00:00",
+    "updatedAt": "2026-12-11T14:56:49.091593+00:00",
     "fail_count": 0
   },
   "Kichiguy": {
@@ -13343,8 +13345,8 @@
     "isPrivate": false,
     "displayName": "キチガイ",
     "avatarUrl": "",
-    "sampledAt": "2026-12-11T12:36:11.058568+00:00",
-    "updatedAt": "2026-12-11T12:36:11.058568+00:00",
+    "sampledAt": "2026-12-11T14:56:54.172679+00:00",
+    "updatedAt": "2026-12-11T14:56:54.172679+00:00",
     "fail_count": 0
   },
   "ruler": {
@@ -13359,8 +13361,8 @@
     "isPrivate": false,
     "displayName": "るーらあ",
     "avatarUrl": "/uploads/avatars/avatar_739_1774197117467.webp",
-    "sampledAt": "2026-12-11T12:36:13.360320+00:00",
-    "updatedAt": "2026-12-11T12:36:13.360320+00:00",
+    "sampledAt": "2026-12-11T14:56:56.600187+00:00",
+    "updatedAt": "2026-12-11T14:56:56.600187+00:00",
     "fail_count": 0
   },
   "omame": {
@@ -13375,8 +13377,8 @@
     "isPrivate": false,
     "displayName": "omame",
     "avatarUrl": "/uploads/avatars/avatar_14934_1774248080613.webp",
-    "sampledAt": "2026-12-11T12:36:15.838971+00:00",
-    "updatedAt": "2026-12-11T12:36:15.838971+00:00",
+    "sampledAt": "2026-12-11T14:56:59.300879+00:00",
+    "updatedAt": "2026-12-11T14:56:59.300879+00:00",
     "fail_count": 0
   },
   "Jonathan": {
@@ -13391,8 +13393,8 @@
     "isPrivate": false,
     "displayName": "ジョナサン・ジョースター",
     "avatarUrl": "/uploads/avatars/avatar_24111_1774269590836.webp",
-    "sampledAt": "2026-12-11T12:36:18.673713+00:00",
-    "updatedAt": "2026-12-11T12:36:18.673713+00:00",
+    "sampledAt": "2026-12-11T14:57:01.799906+00:00",
+    "updatedAt": "2026-12-11T14:57:01.799906+00:00",
     "fail_count": 0
   },
   "karaage_01_": {
@@ -13407,8 +13409,8 @@
     "isPrivate": false,
     "displayName": "からあげくん",
     "avatarUrl": "/uploads/avatars/avatar_23300_1774263512072.webp",
-    "sampledAt": "2026-12-11T12:36:20.833711+00:00",
-    "updatedAt": "2026-12-11T12:36:20.833711+00:00",
+    "sampledAt": "2026-12-11T14:57:03.966828+00:00",
+    "updatedAt": "2026-12-11T14:57:03.966828+00:00",
     "fail_count": 0
   },
   "Dedekingyo": {
@@ -13423,8 +13425,8 @@
     "isPrivate": false,
     "displayName": "テテ金魚",
     "avatarUrl": "/uploads/avatars/avatar_442_1774177517327.webp",
-    "sampledAt": "2026-12-11T12:36:23.670149+00:00",
-    "updatedAt": "2026-12-11T12:36:23.670149+00:00",
+    "sampledAt": "2026-12-11T14:57:06.661181+00:00",
+    "updatedAt": "2026-12-11T14:57:06.661181+00:00",
     "fail_count": 0
   },
   "minatogawahiori": {
@@ -13439,8 +13441,8 @@
     "isPrivate": false,
     "displayName": "ひより(頭痛い)",
     "avatarUrl": "/uploads/avatars/avatar_33535_1777196483875.webp",
-    "sampledAt": "2026-12-11T12:36:26.447681+00:00",
-    "updatedAt": "2026-12-11T12:36:26.447681+00:00",
+    "sampledAt": "2026-12-11T14:57:09.523549+00:00",
+    "updatedAt": "2026-12-11T14:57:09.523549+00:00",
     "fail_count": 0
   },
   "kdng": {
@@ -13455,8 +13457,8 @@
     "isPrivate": false,
     "displayName": "kdng",
     "avatarUrl": "/uploads/avatars/avatar_20653_1774246628190.webp",
-    "sampledAt": "2026-12-11T12:36:28.646343+00:00",
-    "updatedAt": "2026-12-11T12:36:28.646343+00:00",
+    "sampledAt": "2026-12-11T14:57:11.605334+00:00",
+    "updatedAt": "2026-12-11T14:57:11.605334+00:00",
     "fail_count": 0
   },
   "legstart": {
@@ -13471,8 +13473,8 @@
     "isPrivate": false,
     "displayName": "自認山田",
     "avatarUrl": "/uploads/avatars/avatar_17628_1774257408436.webp",
-    "sampledAt": "2026-12-11T12:36:31.057780+00:00",
-    "updatedAt": "2026-12-11T12:36:31.057780+00:00",
+    "sampledAt": "2026-12-11T14:57:14.553763+00:00",
+    "updatedAt": "2026-12-11T14:57:14.553763+00:00",
     "fail_count": 0
   },
   "Jagao": {
@@ -13487,8 +13489,8 @@
     "isPrivate": false,
     "displayName": "Jagao",
     "avatarUrl": "/uploads/avatars/avatar_22246_1774329264652.webp",
-    "sampledAt": "2026-12-11T12:36:33.370783+00:00",
-    "updatedAt": "2026-12-11T12:36:33.370783+00:00",
+    "sampledAt": "2026-12-11T14:57:16.953274+00:00",
+    "updatedAt": "2026-12-11T14:57:16.953274+00:00",
     "fail_count": 0
   },
   "Yuiga_dokuson": {
@@ -13503,8 +13505,8 @@
     "isPrivate": false,
     "displayName": "唯我独尊",
     "avatarUrl": "https://cdn.discordapp.com/avatars/1460985171582124043/5a3bb3080f1eda3bdd6fc9acddb0f2bd.png",
-    "sampledAt": "2026-12-11T12:36:36.031002+00:00",
-    "updatedAt": "2026-12-11T12:36:36.031002+00:00",
+    "sampledAt": "2026-12-11T14:57:19.819881+00:00",
+    "updatedAt": "2026-12-11T14:57:19.819881+00:00",
     "fail_count": 0
   },
   "himajin_0123": {
@@ -13519,8 +13521,8 @@
     "isPrivate": false,
     "displayName": "ひまじん",
     "avatarUrl": "/uploads/avatars/avatar_18108_1774227855704.webp",
-    "sampledAt": "2026-12-11T12:36:38.623925+00:00",
-    "updatedAt": "2026-12-11T12:36:38.623925+00:00",
+    "sampledAt": "2026-12-11T14:57:22.264202+00:00",
+    "updatedAt": "2026-12-11T14:57:22.264202+00:00",
     "fail_count": 0
   },
   "Grayson01": {
@@ -13535,8 +13537,8 @@
     "isPrivate": false,
     "displayName": "Grayson",
     "avatarUrl": "/uploads/avatars/avatar_29647_1777551809122.webp",
-    "sampledAt": "2026-12-11T12:36:40.926528+00:00",
-    "updatedAt": "2026-12-11T12:36:40.926528+00:00",
+    "sampledAt": "2026-12-11T14:57:24.143498+00:00",
+    "updatedAt": "2026-12-11T14:57:24.143498+00:00",
     "fail_count": 0
   },
   "__nag__i": {
@@ -13551,8 +13553,8 @@
     "isPrivate": false,
     "displayName": "なぎ🐼",
     "avatarUrl": "/uploads/avatars/avatar_19080_1774234664914.webp",
-    "sampledAt": "2026-12-11T12:36:43.456337+00:00",
-    "updatedAt": "2026-12-11T12:36:43.456337+00:00",
+    "sampledAt": "2026-12-11T14:57:26.699088+00:00",
+    "updatedAt": "2026-12-11T14:57:26.699088+00:00",
     "fail_count": 0
   },
   "Dangoo": {
@@ -13567,8 +13569,8 @@
     "isPrivate": false,
     "displayName": "さんしょくだんご🍡",
     "avatarUrl": "/uploads/avatars/avatar_18128_1774261345586.webp",
-    "sampledAt": "2026-12-11T12:36:46.341700+00:00",
-    "updatedAt": "2026-12-11T12:36:46.341700+00:00",
+    "sampledAt": "2026-12-11T14:57:29.579792+00:00",
+    "updatedAt": "2026-12-11T14:57:29.579792+00:00",
     "fail_count": 0
   },
   "Vanquish_puuru": {
@@ -13583,8 +13585,8 @@
     "isPrivate": false,
     "displayName": "Vanquish_puuru",
     "avatarUrl": "/uploads/avatars/avatar_32262_1774658145229.webp",
-    "sampledAt": "2026-12-11T12:36:48.410583+00:00",
-    "updatedAt": "2026-12-11T12:36:48.410583+00:00",
+    "sampledAt": "2026-12-11T14:57:31.609004+00:00",
+    "updatedAt": "2026-12-11T14:57:31.609004+00:00",
     "fail_count": 0
   },
   "inngen_sbr": {
@@ -13599,8 +13601,8 @@
     "isPrivate": false,
     "displayName": "inngen_sbr",
     "avatarUrl": "/uploads/avatars/avatar_20896_1774245332388.webp",
-    "sampledAt": "2026-12-11T12:36:51.142774+00:00",
-    "updatedAt": "2026-12-11T12:36:51.142774+00:00",
+    "sampledAt": "2026-12-11T14:57:34.408181+00:00",
+    "updatedAt": "2026-12-11T14:57:34.408181+00:00",
     "fail_count": 0
   },
   "Magurodon8": {
@@ -13615,8 +13617,8 @@
     "isPrivate": false,
     "displayName": "Magurodon🇯🇵",
     "avatarUrl": "",
-    "sampledAt": "2026-12-11T12:36:53.718202+00:00",
-    "updatedAt": "2026-12-11T12:36:53.718202+00:00",
+    "sampledAt": "2026-12-11T14:57:36.468805+00:00",
+    "updatedAt": "2026-12-11T14:57:36.468805+00:00",
     "fail_count": 0
   },
   "shigeaki": {
@@ -13631,8 +13633,8 @@
     "isPrivate": false,
     "displayName": "茂明です。",
     "avatarUrl": "/uploads/avatars/avatar_18833_1774247577118.webp",
-    "sampledAt": "2026-12-11T12:36:56.109886+00:00",
-    "updatedAt": "2026-12-11T12:36:56.109886+00:00",
+    "sampledAt": "2026-12-11T14:57:39.129494+00:00",
+    "updatedAt": "2026-12-11T14:57:39.129494+00:00",
     "fail_count": 0
   },
   "tkg": {
@@ -13663,8 +13665,8 @@
     "isPrivate": false,
     "displayName": "オブしげまち",
     "avatarUrl": "",
-    "sampledAt": "2026-12-11T12:40:13.892195+00:00",
-    "updatedAt": "2026-12-11T12:40:13.892195+00:00",
+    "sampledAt": "2026-12-11T15:00:52.329828+00:00",
+    "updatedAt": "2026-12-11T15:00:52.329828+00:00",
     "fail_count": 0
   },
   "oishigohan_1107": {
@@ -13679,8 +13681,8 @@
     "isPrivate": false,
     "displayName": "いつも白米美味しい",
     "avatarUrl": "/uploads/avatars/avatar_34734_1776501606483.webp",
-    "sampledAt": "2026-12-11T12:37:00.923714+00:00",
-    "updatedAt": "2026-12-11T12:37:00.923714+00:00",
+    "sampledAt": "2026-12-11T14:57:44.906013+00:00",
+    "updatedAt": "2026-12-11T14:57:44.906013+00:00",
     "fail_count": 0
   },
   "UtterSage2176": {
@@ -13695,8 +13697,8 @@
     "isPrivate": false,
     "displayName": "ﾐﾆｼﾞﾝｵｳｶﾞ",
     "avatarUrl": "/uploads/avatars/avatar_53_1773897470786.webp",
-    "sampledAt": "2026-12-11T12:37:06.746278+00:00",
-    "updatedAt": "2026-12-11T12:37:06.746278+00:00",
+    "sampledAt": "2026-12-11T14:57:49.775130+00:00",
+    "updatedAt": "2026-12-11T14:57:49.775130+00:00",
     "fail_count": 0
   },
   "shotagameCH": {
@@ -13711,8 +13713,8 @@
     "isPrivate": false,
     "displayName": "しょうた",
     "avatarUrl": "/uploads/avatars/avatar_31094_1777437227402.webp",
-    "sampledAt": "2026-12-11T12:37:11.798178+00:00",
-    "updatedAt": "2026-12-11T12:37:11.798178+00:00",
+    "sampledAt": "2026-12-11T14:57:54.704639+00:00",
+    "updatedAt": "2026-12-11T14:57:54.704639+00:00",
     "fail_count": 0
   },
   "SHOHS_jp": {
@@ -13727,8 +13729,8 @@
     "isPrivate": false,
     "displayName": "SHOHS 公式",
     "avatarUrl": "/uploads/avatars/avatar_31661_1774620007019.webp",
-    "sampledAt": "2026-12-11T12:37:13.577682+00:00",
-    "updatedAt": "2026-12-11T12:37:13.577682+00:00",
+    "sampledAt": "2026-12-11T14:57:57.107795+00:00",
+    "updatedAt": "2026-12-11T14:57:57.107795+00:00",
     "fail_count": 0
   },
   "egg": {
@@ -13738,13 +13740,13 @@
     "followersCount": 12,
     "followingCount": 10,
     "createdAt": "2026-08-23T22:56:28.431Z",
-    "rate": 0.0586,
+    "rate": 0.0585,
     "isBot": false,
     "isPrivate": false,
     "displayName": "たまごっちサブん",
     "avatarUrl": "/uploads/avatars/avatar_42214_1787526093357.webp",
-    "sampledAt": "2026-12-11T12:37:18.813971+00:00",
-    "updatedAt": "2026-12-11T12:37:18.813971+00:00",
+    "sampledAt": "2026-12-11T14:57:59.620482+00:00",
+    "updatedAt": "2026-12-11T14:57:59.620482+00:00",
     "fail_count": 0
   },
   "godmisosoup": {
@@ -13759,8 +13761,8 @@
     "isPrivate": false,
     "displayName": "godmisosoup",
     "avatarUrl": "/uploads/avatars/avatar_23727_1774266770370.webp",
-    "sampledAt": "2026-12-11T12:37:23.565906+00:00",
-    "updatedAt": "2026-12-11T12:37:23.565906+00:00",
+    "sampledAt": "2026-12-11T14:58:02.028800+00:00",
+    "updatedAt": "2026-12-11T14:58:02.028800+00:00",
     "fail_count": 0
   },
   "A3ah1me": {
@@ -13775,8 +13777,8 @@
     "isPrivate": false,
     "displayName": "朝姫",
     "avatarUrl": "/uploads/avatars/avatar_338_1774176173315.webp",
-    "sampledAt": "2026-12-11T12:37:26.088424+00:00",
-    "updatedAt": "2026-12-11T12:37:26.088424+00:00",
+    "sampledAt": "2026-12-11T14:58:04.605388+00:00",
+    "updatedAt": "2026-12-11T14:58:04.605388+00:00",
     "fail_count": 0
   },
   "Neginigix4": {
@@ -13823,8 +13825,8 @@
     "isPrivate": false,
     "displayName": "すに",
     "avatarUrl": "/uploads/avatars/avatar_34492_1776679709470.webp",
-    "sampledAt": "2026-12-11T12:37:28.659636+00:00",
-    "updatedAt": "2026-12-11T12:37:28.659636+00:00",
+    "sampledAt": "2026-12-11T14:58:07.104262+00:00",
+    "updatedAt": "2026-12-11T14:58:07.104262+00:00",
     "fail_count": 0
   },
   "Hasegawa": {
@@ -13855,8 +13857,8 @@
     "isPrivate": false,
     "displayName": "Gork",
     "avatarUrl": "/uploads/avatars/avatar_29259_1774589910594.webp",
-    "sampledAt": "2026-12-11T12:37:31.655402+00:00",
-    "updatedAt": "2026-12-11T12:37:31.655402+00:00",
+    "sampledAt": "2026-12-11T14:58:10.022370+00:00",
+    "updatedAt": "2026-12-11T14:58:10.022370+00:00",
     "fail_count": 0
   },
   "ria_granturismo": {
@@ -13886,8 +13888,8 @@
     "isPrivate": false,
     "displayName": "寂雲",
     "avatarUrl": "/uploads/avatars/avatar_20959_1775365149508.webp",
-    "sampledAt": "2026-12-11T12:37:33.658831+00:00",
-    "updatedAt": "2026-12-11T12:37:33.658831+00:00",
+    "sampledAt": "2026-12-11T14:58:12.263963+00:00",
+    "updatedAt": "2026-12-11T14:58:12.263963+00:00",
     "fail_count": 0
   },
   "nonbiri_ngi46": {
@@ -13902,8 +13904,8 @@
     "isPrivate": false,
     "displayName": "nonbiri_ngi46",
     "avatarUrl": "/uploads/avatars/avatar_31112_1774603014089.webp",
-    "sampledAt": "2026-12-11T12:37:35.961438+00:00",
-    "updatedAt": "2026-12-11T12:37:35.961438+00:00",
+    "sampledAt": "2026-12-11T14:58:15.047977+00:00",
+    "updatedAt": "2026-12-11T14:58:15.047977+00:00",
     "fail_count": 0
   },
   "k0M_56": {
@@ -13918,8 +13920,8 @@
     "isPrivate": false,
     "displayName": "こム",
     "avatarUrl": "/uploads/avatars/avatar_26902_1774918971535.webp",
-    "sampledAt": "2026-12-11T12:37:38.395109+00:00",
-    "updatedAt": "2026-12-11T12:37:38.395109+00:00",
+    "sampledAt": "2026-12-11T14:58:16.852341+00:00",
+    "updatedAt": "2026-12-11T14:58:16.852341+00:00",
     "fail_count": 0
   },
   "Gaizy": {
@@ -13934,8 +13936,8 @@
     "isPrivate": false,
     "displayName": "Gaizy",
     "avatarUrl": "/uploads/avatars/avatar_24390_1774272678966.webp",
-    "sampledAt": "2026-12-11T12:37:41.084387+00:00",
-    "updatedAt": "2026-12-11T12:37:41.084387+00:00",
+    "sampledAt": "2026-12-11T14:58:19.811641+00:00",
+    "updatedAt": "2026-12-11T14:58:19.811641+00:00",
     "fail_count": 0
   },
   "agepan_ketupan": {
@@ -13950,8 +13952,8 @@
     "isPrivate": false,
     "displayName": "あげぱん",
     "avatarUrl": "/uploads/avatars/avatar_32445_1774708343638.webp",
-    "sampledAt": "2026-12-11T12:37:43.467549+00:00",
-    "updatedAt": "2026-12-11T12:37:43.467549+00:00",
+    "sampledAt": "2026-12-11T14:58:22.527198+00:00",
+    "updatedAt": "2026-12-11T14:58:22.527198+00:00",
     "fail_count": 0
   },
   "konpeko": {
@@ -13966,8 +13968,8 @@
     "isPrivate": false,
     "displayName": "こんぺこ☄️",
     "avatarUrl": "/uploads/avatars/avatar_29601_1774474938933.webp",
-    "sampledAt": "2026-12-11T12:37:46.149827+00:00",
-    "updatedAt": "2026-12-11T12:37:46.149827+00:00",
+    "sampledAt": "2026-12-11T14:58:24.564257+00:00",
+    "updatedAt": "2026-12-11T14:58:24.564257+00:00",
     "fail_count": 0
   },
   "Yang_honu": {
@@ -13977,13 +13979,13 @@
     "followersCount": 58,
     "followingCount": 46,
     "createdAt": "2026-05-18T23:04:51.974Z",
-    "rate": 0.7716,
+    "rate": 0.7712,
     "isBot": false,
     "isPrivate": false,
     "displayName": "とんにく",
     "avatarUrl": "/uploads/avatars/avatar_36782_1779145712660.webp",
-    "sampledAt": "2026-12-11T12:30:16.092863+00:00",
-    "updatedAt": "2026-12-11T12:30:16.092863+00:00",
+    "sampledAt": "2026-12-11T14:51:06.823477+00:00",
+    "updatedAt": "2026-12-11T14:51:06.823477+00:00",
     "fail_count": 0
   },
   "2r": {
@@ -14045,8 +14047,8 @@
     "isPrivate": false,
     "displayName": "hirotororo87853",
     "avatarUrl": "/uploads/avatars/avatar_17485_1774198203178.webp",
-    "sampledAt": "2026-12-11T12:37:48.924479+00:00",
-    "updatedAt": "2026-12-11T12:37:48.924479+00:00",
+    "sampledAt": "2026-12-11T14:58:27.092303+00:00",
+    "updatedAt": "2026-12-11T14:58:27.092303+00:00",
     "fail_count": 0
   },
   "koushikunn": {
@@ -14061,8 +14063,8 @@
     "isPrivate": false,
     "displayName": "koushikunn",
     "avatarUrl": "/uploads/avatars/avatar_24481_1774339250658.webp",
-    "sampledAt": "2026-12-11T12:37:51.364727+00:00",
-    "updatedAt": "2026-12-11T12:37:51.364727+00:00",
+    "sampledAt": "2026-12-11T14:58:29.453706+00:00",
+    "updatedAt": "2026-12-11T14:58:29.453706+00:00",
     "fail_count": 0
   },
   "shino_05": {
@@ -14077,8 +14079,8 @@
     "isPrivate": false,
     "displayName": "しの",
     "avatarUrl": "/uploads/avatars/avatar_26585_1774335322464.webp",
-    "sampledAt": "2026-12-11T12:37:53.560564+00:00",
-    "updatedAt": "2026-12-11T12:37:53.560564+00:00",
+    "sampledAt": "2026-12-11T14:58:31.992365+00:00",
+    "updatedAt": "2026-12-11T14:58:31.992365+00:00",
     "fail_count": 0
   },
   "h0": {
@@ -14093,8 +14095,8 @@
     "isPrivate": false,
     "displayName": "ほ。",
     "avatarUrl": "/uploads/avatars/avatar_24777_1774277690178.webp",
-    "sampledAt": "2026-12-11T12:37:55.920166+00:00",
-    "updatedAt": "2026-12-11T12:37:55.920166+00:00",
+    "sampledAt": "2026-12-11T14:58:34.326594+00:00",
+    "updatedAt": "2026-12-11T14:58:34.326594+00:00",
     "fail_count": 0
   },
   "Lilith": {
@@ -14109,8 +14111,8 @@
     "isPrivate": false,
     "displayName": "Lilith(しーちゃん的な)",
     "avatarUrl": "/uploads/avatars/avatar_35117_1776535483648.webp",
-    "sampledAt": "2026-12-11T12:35:26.099652+00:00",
-    "updatedAt": "2026-12-11T12:35:26.099652+00:00",
+    "sampledAt": "2026-12-11T14:56:09.238818+00:00",
+    "updatedAt": "2026-12-11T14:56:09.238818+00:00",
     "fail_count": 0
   },
   "tshm_myzk_tonyu": {
@@ -14125,8 +14127,8 @@
     "isPrivate": false,
     "displayName": "とうにゅう",
     "avatarUrl": "/uploads/avatars/avatar_27001_1774498455583.webp",
-    "sampledAt": "2026-12-11T12:37:58.650481+00:00",
-    "updatedAt": "2026-12-11T12:37:58.650481+00:00",
+    "sampledAt": "2026-12-11T14:58:37.262016+00:00",
+    "updatedAt": "2026-12-11T14:58:37.262016+00:00",
     "fail_count": 0
   },
   "Shownan": {
@@ -14141,8 +14143,8 @@
     "isPrivate": false,
     "displayName": "しょーなんっ！",
     "avatarUrl": "/uploads/avatars/avatar_31702_1776319775042.webp",
-    "sampledAt": "2026-12-11T12:38:01.167417+00:00",
-    "updatedAt": "2026-12-11T12:38:01.167417+00:00",
+    "sampledAt": "2026-12-11T14:58:39.288369+00:00",
+    "updatedAt": "2026-12-11T14:58:39.288369+00:00",
     "fail_count": 0
   },
   "Nazono_Himajin": {
@@ -14173,8 +14175,8 @@
     "isPrivate": false,
     "displayName": "神谷宗幣",
     "avatarUrl": "/uploads/avatars/avatar_23948_1774268270960.webp",
-    "sampledAt": "2026-12-11T12:38:05.902739+00:00",
-    "updatedAt": "2026-12-11T12:38:05.902739+00:00",
+    "sampledAt": "2026-12-11T14:58:44.373277+00:00",
+    "updatedAt": "2026-12-11T14:58:44.373277+00:00",
     "fail_count": 0
   },
   "ahiii1218": {
@@ -14184,13 +14186,13 @@
     "followersCount": 72,
     "followingCount": 60,
     "createdAt": "2026-03-24T14:55:41.763Z",
-    "rate": 0.0053,
+    "rate": 0.0052,
     "isBot": false,
     "isPrivate": false,
     "displayName": "あひぃ",
     "avatarUrl": "/uploads/avatars/avatar_27234_1774366422298.webp",
-    "sampledAt": "2026-12-11T12:38:08.641143+00:00",
-    "updatedAt": "2026-12-11T12:38:08.641143+00:00",
+    "sampledAt": "2026-12-11T14:58:47.178244+00:00",
+    "updatedAt": "2026-12-11T14:58:47.178244+00:00",
     "fail_count": 0
   },
   "Hainer": {
@@ -14205,8 +14207,8 @@
     "isPrivate": false,
     "displayName": "Hainer",
     "avatarUrl": "/uploads/avatars/avatar_22241_1774253083415.webp",
-    "sampledAt": "2026-12-11T12:38:11.191407+00:00",
-    "updatedAt": "2026-12-11T12:38:11.191407+00:00",
+    "sampledAt": "2026-12-11T14:58:49.306763+00:00",
+    "updatedAt": "2026-12-11T14:58:49.306763+00:00",
     "fail_count": 0
   },
   "reimu": {
@@ -14221,8 +14223,8 @@
     "isPrivate": false,
     "displayName": "Reimu_Hakurei",
     "avatarUrl": "/uploads/avatars/avatar_19944_1774240547166.webp",
-    "sampledAt": "2026-12-11T12:38:13.817568+00:00",
-    "updatedAt": "2026-12-11T12:38:13.817568+00:00",
+    "sampledAt": "2026-12-11T14:58:51.925101+00:00",
+    "updatedAt": "2026-12-11T14:58:51.925101+00:00",
     "fail_count": 0
   },
   "1w": {
@@ -14232,13 +14234,13 @@
     "followersCount": 75,
     "followingCount": 1,
     "createdAt": "2026-03-24T16:33:35.312Z",
-    "rate": 2.1628,
+    "rate": 2.1627,
     "isBot": false,
     "isPrivate": false,
     "displayName": "Yahoo!ニュース",
     "avatarUrl": "/uploads/avatars/avatar_27302_1774370069978.webp",
-    "sampledAt": "2026-12-11T14:46:53.952187+00:00",
-    "updatedAt": "2026-12-11T14:46:53.952187+00:00",
+    "sampledAt": "2026-12-11T15:00:43.370097+00:00",
+    "updatedAt": "2026-12-11T15:00:43.370097+00:00",
     "fail_count": 0
   },
   "ayh": {
@@ -14253,8 +14255,8 @@
     "isPrivate": false,
     "displayName": "あやは",
     "avatarUrl": "/uploads/avatars/avatar_24085_1776754052239.webp",
-    "sampledAt": "2026-12-11T12:38:15.964192+00:00",
-    "updatedAt": "2026-12-11T12:38:15.964192+00:00",
+    "sampledAt": "2026-12-11T14:58:54.367620+00:00",
+    "updatedAt": "2026-12-11T14:58:54.367620+00:00",
     "fail_count": 0
   },
   "Love_Hitler": {
@@ -14269,8 +14271,8 @@
     "isPrivate": false,
     "displayName": "卐風車卐",
     "avatarUrl": "/uploads/avatars/avatar_19608_1774268599990.webp",
-    "sampledAt": "2026-12-11T12:38:21.206545+00:00",
-    "updatedAt": "2026-12-11T12:38:21.206545+00:00",
+    "sampledAt": "2026-12-11T14:58:59.346357+00:00",
+    "updatedAt": "2026-12-11T14:58:59.346357+00:00",
     "fail_count": 0
   },
   "himiko": {
@@ -14301,8 +14303,8 @@
     "isPrivate": false,
     "displayName": "Yusho",
     "avatarUrl": "/uploads/avatars/avatar_29700_1774502089576.webp",
-    "sampledAt": "2026-12-11T12:38:23.444737+00:00",
-    "updatedAt": "2026-12-11T12:38:23.444737+00:00",
+    "sampledAt": "2026-12-11T14:59:02.491832+00:00",
+    "updatedAt": "2026-12-11T14:59:02.491832+00:00",
     "fail_count": 0
   },
   "yoshiwara": {
@@ -14332,8 +14334,8 @@
     "isPrivate": false,
     "displayName": "Huku",
     "avatarUrl": "/uploads/avatars/avatar_29654_1774483890012.webp",
-    "sampledAt": "2026-12-11T12:38:26.391517+00:00",
-    "updatedAt": "2026-12-11T12:38:26.391517+00:00",
+    "sampledAt": "2026-12-11T14:59:04.730526+00:00",
+    "updatedAt": "2026-12-11T14:59:04.730526+00:00",
     "fail_count": 0
   },
   "yui_shirahama": {
@@ -14343,13 +14345,13 @@
     "followersCount": 67,
     "followingCount": 124,
     "createdAt": "2026-03-28T17:33:39.303Z",
-    "rate": 0.0091,
+    "rate": 0.009,
     "isBot": false,
     "isPrivate": true,
     "displayName": "yui_shirahama",
     "avatarUrl": "",
-    "sampledAt": "2026-12-11T12:38:31.202928+00:00",
-    "updatedAt": "2026-12-11T12:38:31.202928+00:00",
+    "sampledAt": "2026-12-11T14:59:09.505576+00:00",
+    "updatedAt": "2026-12-11T14:59:09.505576+00:00",
     "fail_count": 0
   },
   "h": {
@@ -14364,8 +14366,8 @@
     "isPrivate": false,
     "displayName": "はらまき",
     "avatarUrl": "",
-    "sampledAt": "2026-12-11T12:38:36.055824+00:00",
-    "updatedAt": "2026-12-11T12:38:36.055824+00:00",
+    "sampledAt": "2026-12-11T14:59:14.293092+00:00",
+    "updatedAt": "2026-12-11T14:59:14.293092+00:00",
     "fail_count": 0
   },
   "shiroha": {
@@ -14413,8 +14415,8 @@
     "isPrivate": false,
     "displayName": "mahiro_95",
     "avatarUrl": "/uploads/avatars/avatar_34494_1776468549319.webp",
-    "sampledAt": "2026-12-11T12:38:38.484098+00:00",
-    "updatedAt": "2026-12-11T12:38:38.484098+00:00",
+    "sampledAt": "2026-12-11T14:59:17.091165+00:00",
+    "updatedAt": "2026-12-11T14:59:17.091165+00:00",
     "fail_count": 0
   },
   "ShinjukuSokai": {
@@ -14429,8 +14431,8 @@
     "isPrivate": false,
     "displayName": "きれいなZ李🇷🇺🚀",
     "avatarUrl": "/uploads/avatars/avatar_32437_1774707553043.webp",
-    "sampledAt": "2026-12-11T12:38:40.928133+00:00",
-    "updatedAt": "2026-12-11T12:38:40.928133+00:00",
+    "sampledAt": "2026-12-11T14:59:20.057559+00:00",
+    "updatedAt": "2026-12-11T14:59:20.057559+00:00",
     "fail_count": 0
   },
   "Hatsune": {
@@ -14460,8 +14462,8 @@
     "isPrivate": false,
     "displayName": "兵士",
     "avatarUrl": "/uploads/avatars/avatar_963_1774279452695.webp",
-    "sampledAt": "2026-12-11T12:38:43.456328+00:00",
-    "updatedAt": "2026-12-11T12:38:43.456328+00:00",
+    "sampledAt": "2026-12-11T14:59:22.235207+00:00",
+    "updatedAt": "2026-12-11T14:59:22.235207+00:00",
     "fail_count": 0
   },
   "Hikamani_suki": {
@@ -14492,8 +14494,8 @@
     "isPrivate": false,
     "displayName": "humika",
     "avatarUrl": "/uploads/avatars/avatar_25233_1774290478708.webp",
-    "sampledAt": "2026-12-11T12:38:48.523839+00:00",
-    "updatedAt": "2026-12-11T12:38:48.523839+00:00",
+    "sampledAt": "2026-12-11T14:59:27.058768+00:00",
+    "updatedAt": "2026-12-11T14:59:27.058768+00:00",
     "fail_count": 0
   },
   "JMA_kishou": {
@@ -14508,8 +14510,8 @@
     "isPrivate": false,
     "displayName": "気象庁",
     "avatarUrl": "/uploads/avatars/avatar_26811_1774346353976.webp",
-    "sampledAt": "2026-12-11T12:38:51.092705+00:00",
-    "updatedAt": "2026-12-11T12:38:51.092705+00:00",
+    "sampledAt": "2026-12-11T14:59:29.891949+00:00",
+    "updatedAt": "2026-12-11T14:59:29.891949+00:00",
     "fail_count": 0
   },
   "Tom_": {
@@ -14571,8 +14573,8 @@
     "isPrivate": false,
     "displayName": "黒潮",
     "avatarUrl": "/uploads/avatars/avatar_20413_1779281083786.webp",
-    "sampledAt": "2026-12-11T12:38:53.510085+00:00",
-    "updatedAt": "2026-12-11T12:38:53.510085+00:00",
+    "sampledAt": "2026-12-11T14:59:32.119388+00:00",
+    "updatedAt": "2026-12-11T14:59:32.119388+00:00",
     "fail_count": 0
   },
   "MotiMoti": {
@@ -14604,8 +14606,8 @@
     "isPrivate": false,
     "displayName": "ぽーりと",
     "avatarUrl": "/uploads/avatars/avatar_22306_1774253867239.webp",
-    "sampledAt": "2026-12-11T12:38:55.992890+00:00",
-    "updatedAt": "2026-12-11T12:38:55.992890+00:00",
+    "sampledAt": "2026-12-11T14:59:34.268759+00:00",
+    "updatedAt": "2026-12-11T14:59:34.268759+00:00",
     "fail_count": 0
   },
   "io_23": {
@@ -14636,8 +14638,8 @@
     "isPrivate": false,
     "displayName": "みまさか",
     "avatarUrl": "/uploads/avatars/avatar_18633_1774232188911.webp",
-    "sampledAt": "2026-12-11T12:38:58.621457+00:00",
-    "updatedAt": "2026-12-11T12:38:58.621457+00:00",
+    "sampledAt": "2026-12-11T14:59:36.907582+00:00",
+    "updatedAt": "2026-12-11T14:59:36.907582+00:00",
     "fail_count": 0
   },
   "maki0304": {
@@ -14647,13 +14649,13 @@
     "followersCount": 84,
     "followingCount": 83,
     "createdAt": "2026-03-22T12:17:11.339Z",
-    "rate": 0.0223,
+    "rate": 0.0222,
     "isBot": false,
     "isPrivate": false,
     "displayName": "Maki",
     "avatarUrl": "/uploads/avatars/avatar_773_1775895707969.webp",
-    "sampledAt": "2026-12-11T12:39:01.067271+00:00",
-    "updatedAt": "2026-12-11T12:39:01.067271+00:00",
+    "sampledAt": "2026-12-11T14:59:39.360180+00:00",
+    "updatedAt": "2026-12-11T14:59:39.360180+00:00",
     "fail_count": 0
   },
   "Norika": {
@@ -14668,8 +14670,8 @@
     "isPrivate": false,
     "displayName": "雅香",
     "avatarUrl": "/uploads/avatars/avatar_353_1774177089405.webp",
-    "sampledAt": "2026-12-11T12:39:03.875981+00:00",
-    "updatedAt": "2026-12-11T12:39:03.875981+00:00",
+    "sampledAt": "2026-12-11T14:59:41.867956+00:00",
+    "updatedAt": "2026-12-11T14:59:41.867956+00:00",
     "fail_count": 0
   },
   "amisu": {
@@ -14684,8 +14686,8 @@
     "isPrivate": false,
     "displayName": "あみす",
     "avatarUrl": "/uploads/avatars/avatar_27090_1774356502305.webp",
-    "sampledAt": "2026-12-11T12:39:05.911417+00:00",
-    "updatedAt": "2026-12-11T12:39:05.911417+00:00",
+    "sampledAt": "2026-12-11T14:59:44.455579+00:00",
+    "updatedAt": "2026-12-11T14:59:44.455579+00:00",
     "fail_count": 0
   },
   "kanimis0": {
@@ -14700,8 +14702,8 @@
     "isPrivate": false,
     "displayName": "かにみそ",
     "avatarUrl": "/uploads/avatars/avatar_18959_1774233923752.webp",
-    "sampledAt": "2026-12-11T12:39:08.418517+00:00",
-    "updatedAt": "2026-12-11T12:39:08.418517+00:00",
+    "sampledAt": "2026-12-11T14:59:47.027538+00:00",
+    "updatedAt": "2026-12-11T14:59:47.027538+00:00",
     "fail_count": 0
   },
   "xnj": {
@@ -14716,8 +14718,8 @@
     "isPrivate": false,
     "displayName": "シンジ(xnj6245)",
     "avatarUrl": "/uploads/avatars/avatar_1228_1774228073184.webp",
-    "sampledAt": "2026-12-11T12:39:11.339718+00:00",
-    "updatedAt": "2026-12-11T12:39:11.339718+00:00",
+    "sampledAt": "2026-12-11T14:59:49.559702+00:00",
+    "updatedAt": "2026-12-11T14:59:49.559702+00:00",
     "fail_count": 0
   },
   "Japan_jp": {
@@ -14732,8 +14734,8 @@
     "isPrivate": false,
     "displayName": "夜怜",
     "avatarUrl": "/uploads/avatars/avatar_22090_1774251688170.webp",
-    "sampledAt": "2026-12-11T12:39:13.804522+00:00",
-    "updatedAt": "2026-12-11T12:39:13.804522+00:00",
+    "sampledAt": "2026-12-11T14:59:53.092950+00:00",
+    "updatedAt": "2026-12-11T14:59:53.092950+00:00",
     "fail_count": 0
   },
   "js": {
@@ -14748,8 +14750,8 @@
     "isPrivate": false,
     "displayName": "js",
     "avatarUrl": "/uploads/avatars/avatar_765_1774814789632.webp",
-    "sampledAt": "2026-12-11T12:39:16.057646+00:00",
-    "updatedAt": "2026-12-11T12:39:16.057646+00:00",
+    "sampledAt": "2026-12-11T14:59:54.689775+00:00",
+    "updatedAt": "2026-12-11T14:59:54.689775+00:00",
     "fail_count": 0
   },
   "Jissan": {
@@ -14764,8 +14766,8 @@
     "isPrivate": false,
     "displayName": "Jissan",
     "avatarUrl": "/uploads/avatars/avatar_34625_1776490679375.webp",
-    "sampledAt": "2026-12-11T12:39:18.466649+00:00",
-    "updatedAt": "2026-12-11T12:39:18.466649+00:00",
+    "sampledAt": "2026-12-11T14:59:56.952376+00:00",
+    "updatedAt": "2026-12-11T14:59:56.952376+00:00",
     "fail_count": 0
   },
   "namajirupasuta": {
@@ -14780,8 +14782,8 @@
     "isPrivate": false,
     "displayName": "namajirupasuta",
     "avatarUrl": "/uploads/avatars/avatar_20793_1774244763030.webp",
-    "sampledAt": "2026-12-11T12:39:21.077332+00:00",
-    "updatedAt": "2026-12-11T12:39:21.077332+00:00",
+    "sampledAt": "2026-12-11T15:00:00.197665+00:00",
+    "updatedAt": "2026-12-11T15:00:00.197665+00:00",
     "fail_count": 0
   },
   "neojoker_0607": {
@@ -14796,8 +14798,8 @@
     "isPrivate": false,
     "displayName": "ネオジョーカー",
     "avatarUrl": "/uploads/avatars/avatar_19560_1774237479406.webp",
-    "sampledAt": "2026-12-11T12:39:23.445837+00:00",
-    "updatedAt": "2026-12-11T12:39:23.445837+00:00",
+    "sampledAt": "2026-12-11T15:00:03.603408+00:00",
+    "updatedAt": "2026-12-11T15:00:03.603408+00:00",
     "fail_count": 0
   },
   "nikuoja": {
@@ -14812,8 +14814,8 @@
     "isPrivate": false,
     "displayName": "肉体派おじゃる丸",
     "avatarUrl": "/uploads/avatars/avatar_25702_1774318760445.webp",
-    "sampledAt": "2026-12-11T12:39:26.116788+00:00",
-    "updatedAt": "2026-12-11T12:39:26.116788+00:00",
+    "sampledAt": "2026-12-11T15:00:04.809890+00:00",
+    "updatedAt": "2026-12-11T15:00:04.809890+00:00",
     "fail_count": 0
   },
   "NYANJIA0930": {
@@ -14844,8 +14846,8 @@
     "isPrivate": false,
     "displayName": "Kuma_saku",
     "avatarUrl": "/uploads/avatars/avatar_18495_1774232812628.webp",
-    "sampledAt": "2026-12-11T12:39:28.672442+00:00",
-    "updatedAt": "2026-12-11T12:39:28.672442+00:00",
+    "sampledAt": "2026-12-11T15:00:07.599602+00:00",
+    "updatedAt": "2026-12-11T15:00:07.599602+00:00",
     "fail_count": 0
   },
   "himajin001": {
@@ -14860,8 +14862,8 @@
     "isPrivate": false,
     "displayName": "himajin001",
     "avatarUrl": "/uploads/avatars/avatar_17918_1774532495125.webp",
-    "sampledAt": "2026-12-11T12:39:31.227342+00:00",
-    "updatedAt": "2026-12-11T12:39:31.227342+00:00",
+    "sampledAt": "2026-12-11T15:00:09.701094+00:00",
+    "updatedAt": "2026-12-11T15:00:09.701094+00:00",
     "fail_count": 0
   },
   "IHDjUAKwpQ9945": {
@@ -14892,8 +14894,8 @@
     "isPrivate": false,
     "displayName": "ミスタードーナツ🍩",
     "avatarUrl": "/uploads/avatars/avatar_33457_1775321678206.webp",
-    "sampledAt": "2026-12-11T12:39:33.590764+00:00",
-    "updatedAt": "2026-12-11T12:39:33.590764+00:00",
+    "sampledAt": "2026-12-11T15:00:13.069212+00:00",
+    "updatedAt": "2026-12-11T15:00:13.069212+00:00",
     "fail_count": 0
   },
   "Yajusenpai": {
@@ -14908,8 +14910,8 @@
     "isPrivate": false,
     "displayName": "野獣先輩",
     "avatarUrl": "/uploads/avatars/avatar_237_1774175521469.webp",
-    "sampledAt": "2026-12-11T12:39:35.977333+00:00",
-    "updatedAt": "2026-12-11T12:39:35.977333+00:00",
+    "sampledAt": "2026-12-11T15:00:14.761721+00:00",
+    "updatedAt": "2026-12-11T15:00:14.761721+00:00",
     "fail_count": 0
   },
   "sakura93133": {
@@ -14924,8 +14926,8 @@
     "isPrivate": false,
     "displayName": "sakura93133",
     "avatarUrl": "/uploads/avatars/avatar_38_1773883641177.webp",
-    "sampledAt": "2026-12-11T12:39:38.573913+00:00",
-    "updatedAt": "2026-12-11T12:39:38.573913+00:00",
+    "sampledAt": "2026-12-11T15:00:17.109358+00:00",
+    "updatedAt": "2026-12-11T15:00:17.109358+00:00",
     "fail_count": 0
   },
   "minto_39": {
@@ -14935,13 +14937,13 @@
     "followersCount": 43,
     "followingCount": 9,
     "createdAt": "2026-03-27T05:56:33.609Z",
-    "rate": 0.0865,
+    "rate": 0.0864,
     "isBot": false,
     "isPrivate": false,
     "displayName": "せろり",
     "avatarUrl": "/uploads/avatars/avatar_30440_1776952956222.webp",
-    "sampledAt": "2026-12-11T12:39:41.199594+00:00",
-    "updatedAt": "2026-12-11T12:39:41.199594+00:00",
+    "sampledAt": "2026-12-11T15:00:20.327806+00:00",
+    "updatedAt": "2026-12-11T15:00:20.327806+00:00",
     "fail_count": 0
   },
   "X_Japan": {
@@ -14956,8 +14958,8 @@
     "isPrivate": false,
     "displayName": "X Japan Team Karotter",
     "avatarUrl": "/uploads/avatars/avatar_24300_1774271633653.webp",
-    "sampledAt": "2026-12-11T12:39:43.438788+00:00",
-    "updatedAt": "2026-12-11T12:39:43.438788+00:00",
+    "sampledAt": "2026-12-11T15:00:22.240680+00:00",
+    "updatedAt": "2026-12-11T15:00:22.240680+00:00",
     "fail_count": 0
   },
   "Ninja": {
@@ -14988,8 +14990,8 @@
     "isPrivate": false,
     "displayName": "なつまき._.3",
     "avatarUrl": "/uploads/avatars/avatar_26498_1774332010548.webp",
-    "sampledAt": "2026-12-11T12:39:46.027824+00:00",
-    "updatedAt": "2026-12-11T12:39:46.027824+00:00",
+    "sampledAt": "2026-12-11T15:00:25.457981+00:00",
+    "updatedAt": "2026-12-11T15:00:25.457981+00:00",
     "fail_count": 0
   },
   "AECATRA_jp": {
@@ -15004,8 +15006,8 @@
     "isPrivate": false,
     "displayName": "AECATRA_jp",
     "avatarUrl": "/uploads/avatars/avatar_30053_1774548511828.webp",
-    "sampledAt": "2026-12-11T12:39:48.449243+00:00",
-    "updatedAt": "2026-12-11T12:39:48.449243+00:00",
+    "sampledAt": "2026-12-11T15:00:27.058520+00:00",
+    "updatedAt": "2026-12-11T15:00:27.058520+00:00",
     "fail_count": 0
   },
   "Arek_jj": {
@@ -15020,8 +15022,8 @@
     "isPrivate": false,
     "displayName": "アレク",
     "avatarUrl": "/uploads/avatars/avatar_26638_1774337882869.webp",
-    "sampledAt": "2026-12-11T12:39:51.176134+00:00",
-    "updatedAt": "2026-12-11T12:39:51.176134+00:00",
+    "sampledAt": "2026-12-11T15:00:30.535534+00:00",
+    "updatedAt": "2026-12-11T15:00:30.535534+00:00",
     "fail_count": 0
   },
   "jojo": {
@@ -15036,8 +15038,8 @@
     "isPrivate": false,
     "displayName": "mosyo",
     "avatarUrl": "/uploads/avatars/avatar_21949_1774250157865.webp",
-    "sampledAt": "2026-12-11T12:39:53.591262+00:00",
-    "updatedAt": "2026-12-11T12:39:53.591262+00:00",
+    "sampledAt": "2026-12-11T15:00:32.428933+00:00",
+    "updatedAt": "2026-12-11T15:00:32.428933+00:00",
     "fail_count": 0
   },
   "Kentanoojisan": {
@@ -15052,8 +15054,8 @@
     "isPrivate": false,
     "displayName": "ケンタのおじさん",
     "avatarUrl": "/uploads/avatars/avatar_17883_1774761101620.webp",
-    "sampledAt": "2026-12-11T12:39:58.606198+00:00",
-    "updatedAt": "2026-12-11T12:39:58.606198+00:00",
+    "sampledAt": "2026-12-11T15:00:37.321456+00:00",
+    "updatedAt": "2026-12-11T15:00:37.321456+00:00",
     "fail_count": 0
   },
   "Hitono_KoKoRo": {
@@ -15099,8 +15101,8 @@
     "isPrivate": false,
     "displayName": "NTJSK",
     "avatarUrl": "",
-    "sampledAt": "2026-12-11T12:40:01.219330+00:00",
-    "updatedAt": "2026-12-11T12:40:01.219330+00:00",
+    "sampledAt": "2026-12-11T15:00:39.758626+00:00",
+    "updatedAt": "2026-12-11T15:00:39.758626+00:00",
     "fail_count": 0
   },
   "Genshijin": {
@@ -15147,8 +15149,8 @@
     "isPrivate": false,
     "displayName": "Nejimaki_music",
     "avatarUrl": "/uploads/avatars/avatar_1031_1774186289940.webp",
-    "sampledAt": "2026-12-11T12:40:03.526616+00:00",
-    "updatedAt": "2026-12-11T12:40:03.526616+00:00",
+    "sampledAt": "2026-12-11T15:00:42.891822+00:00",
+    "updatedAt": "2026-12-11T15:00:42.891822+00:00",
     "fail_count": 0
   },
   "gojo_satoru": {
@@ -15163,8 +15165,8 @@
     "isPrivate": false,
     "displayName": "さとる",
     "avatarUrl": "/uploads/avatars/avatar_23428_1774265115705.webp",
-    "sampledAt": "2026-12-11T12:40:06.032123+00:00",
-    "updatedAt": "2026-12-11T12:40:06.032123+00:00",
+    "sampledAt": "2026-12-11T15:00:44.548089+00:00",
+    "updatedAt": "2026-12-11T15:00:44.548089+00:00",
     "fail_count": 0
   },
   "grok_": {
@@ -15179,8 +15181,8 @@
     "isPrivate": false,
     "displayName": "grok",
     "avatarUrl": "/uploads/avatars/avatar_19108_1774234790166.webp",
-    "sampledAt": "2026-12-11T12:40:08.609575+00:00",
-    "updatedAt": "2026-12-11T12:40:08.609575+00:00",
+    "sampledAt": "2026-12-11T15:00:47.415789+00:00",
+    "updatedAt": "2026-12-11T15:00:47.415789+00:00",
     "fail_count": 0
   },
   "Koji_TDKR": {
@@ -15210,8 +15212,8 @@
     "isPrivate": false,
     "displayName": "ikura",
     "avatarUrl": "/uploads/avatars/avatar_19705_1794929194052.webp",
-    "sampledAt": "2026-12-11T12:40:11.055351+00:00",
-    "updatedAt": "2026-12-11T12:40:11.055351+00:00",
+    "sampledAt": "2026-12-11T15:00:49.733930+00:00",
+    "updatedAt": "2026-12-11T15:00:49.733930+00:00",
     "fail_count": 0
   },
   "aaron": {
@@ -15226,8 +15228,8 @@
     "isPrivate": false,
     "displayName": "アーロン",
     "avatarUrl": "/uploads/avatars/avatar_30263_1775386993016.webp",
-    "sampledAt": "2026-12-11T12:40:17.128856+00:00",
-    "updatedAt": "2026-12-11T12:40:17.128856+00:00",
+    "sampledAt": "2026-12-11T15:00:55.003136+00:00",
+    "updatedAt": "2026-12-11T15:00:55.003136+00:00",
     "fail_count": 0
   },
   "Yukk_2026_PWR": {
@@ -15258,8 +15260,8 @@
     "isPrivate": false,
     "displayName": "ゅ ぅ",
     "avatarUrl": "/uploads/avatars/avatar_34700_1777018274805.webp",
-    "sampledAt": "2026-12-11T12:40:18.762007+00:00",
-    "updatedAt": "2026-12-11T12:40:18.762007+00:00",
+    "sampledAt": "2026-12-11T15:00:57.010334+00:00",
+    "updatedAt": "2026-12-11T15:00:57.010334+00:00",
     "fail_count": 0
   },
   "yaju_senpi": {
@@ -15274,8 +15276,8 @@
     "isPrivate": false,
     "displayName": "閃々",
     "avatarUrl": "/uploads/avatars/avatar_22320_1774253774100.webp",
-    "sampledAt": "2026-12-11T12:40:21.121948+00:00",
-    "updatedAt": "2026-12-11T12:40:21.121948+00:00",
+    "sampledAt": "2026-12-11T15:00:59.365480+00:00",
+    "updatedAt": "2026-12-11T15:00:59.365480+00:00",
     "fail_count": 0
   },
   "hajimesyacho": {
@@ -15290,8 +15292,8 @@
     "isPrivate": false,
     "displayName": "はじめしゃちょー(hajime)",
     "avatarUrl": "/uploads/avatars/avatar_17552_1774199791066.webp",
-    "sampledAt": "2026-12-11T12:40:23.439143+00:00",
-    "updatedAt": "2026-12-11T12:40:23.439143+00:00",
+    "sampledAt": "2026-12-11T15:01:02.969456+00:00",
+    "updatedAt": "2026-12-11T15:01:02.969456+00:00",
     "fail_count": 0
   },
   "hiroyuki_yajima": {
@@ -15306,8 +15308,8 @@
     "isPrivate": false,
     "displayName": "hiroyuki_yajima ✅(本物)🍟ひろっぴ",
     "avatarUrl": "/uploads/avatars/avatar_18325_1774230074132.webp",
-    "sampledAt": "2026-12-11T12:40:26.509422+00:00",
-    "updatedAt": "2026-12-11T12:40:26.509422+00:00",
+    "sampledAt": "2026-12-11T15:01:04.773201+00:00",
+    "updatedAt": "2026-12-11T15:01:04.773201+00:00",
     "fail_count": 0
   },
   "hito_2525": {
@@ -15322,8 +15324,8 @@
     "isPrivate": false,
     "displayName": "ひと",
     "avatarUrl": "/uploads/avatars/avatar_22114_1774252027891.webp",
-    "sampledAt": "2026-12-11T12:40:28.853239+00:00",
-    "updatedAt": "2026-12-11T12:40:28.853239+00:00",
+    "sampledAt": "2026-12-11T15:01:07.339586+00:00",
+    "updatedAt": "2026-12-11T15:01:07.339586+00:00",
     "fail_count": 0
   },
   "muzan_kibutsuji": {
@@ -15338,8 +15340,8 @@
     "isPrivate": false,
     "displayName": "鬼舞辻無惨",
     "avatarUrl": "/uploads/avatars/avatar_26323_1774325230223.webp",
-    "sampledAt": "2026-12-11T12:40:30.962494+00:00",
-    "updatedAt": "2026-12-11T12:40:30.962494+00:00",
+    "sampledAt": "2026-12-11T15:01:09.501526+00:00",
+    "updatedAt": "2026-12-11T15:01:09.501526+00:00",
     "fail_count": 0
   },
   "Yaju_senpai": {
@@ -17209,8 +17211,8 @@
     "isPrivate": true,
     "displayName": "榊",
     "avatarUrl": "/uploads/avatars/avatar_37316_1795962017605.webp",
-    "sampledAt": "2026-12-11T14:44:15.207710+00:00",
-    "updatedAt": "2026-12-11T14:44:15.207710+00:00",
+    "sampledAt": "2026-12-11T15:01:47.506404+00:00",
+    "updatedAt": "2026-12-11T15:01:47.506404+00:00",
     "fail_count": 0
   },
   "LaLuMu": {
@@ -17895,8 +17897,8 @@
     "isPrivate": false,
     "displayName": "Uny@イラスト",
     "avatarUrl": "/uploads/avatars/avatar_28128_1774860587333.webp",
-    "sampledAt": "2026-12-11T14:48:22.784874+00:00",
-    "updatedAt": "2026-12-11T14:48:22.784874+00:00",
+    "sampledAt": "2026-12-11T14:57:47.993780+00:00",
+    "updatedAt": "2026-12-11T14:57:47.993780+00:00",
     "fail_count": 0
   },
   "n01": {
@@ -18029,17 +18031,17 @@
   "uzu": {
     "userId": "18503",
     "username": "uzu",
-    "postsCount": 26785,
+    "postsCount": 26787,
     "followersCount": 170,
     "followingCount": 107,
     "createdAt": "2026-03-23T01:55:41.186Z",
-    "rate": 4.2349,
+    "rate": 4.235,
     "isBot": false,
     "isPrivate": false,
     "displayName": "佐藤渦",
     "avatarUrl": "/uploads/avatars/avatar_18503_1785857581043.webp",
-    "sampledAt": "2026-12-11T14:47:22.468562+00:00",
-    "updatedAt": "2026-12-11T14:47:22.468562+00:00",
+    "sampledAt": "2026-12-11T15:00:49.756120+00:00",
+    "updatedAt": "2026-12-11T15:00:49.756120+00:00",
     "fail_count": 0
   },
   "00p": {
@@ -18549,8 +18551,8 @@
     "isPrivate": false,
     "displayName": "メメv2xzeaup",
     "avatarUrl": "/uploads/avatars/avatar_36734_1779025963136.webp",
-    "sampledAt": "2026-12-11T12:30:40.314634+00:00",
-    "updatedAt": "2026-12-11T12:30:40.314634+00:00",
+    "sampledAt": "2026-12-11T14:51:33.421139+00:00",
+    "updatedAt": "2026-12-11T14:51:33.421139+00:00",
     "fail_count": 0
   },
   "SPQR": {
@@ -21612,13 +21614,13 @@
     "followersCount": 241,
     "followingCount": 245,
     "createdAt": "2026-03-23T05:52:28.020Z",
-    "rate": 1.0461,
+    "rate": 1.046,
     "isBot": false,
     "isPrivate": false,
     "displayName": "v1st4",
     "avatarUrl": "/uploads/avatars/avatar_20918_1794048078139.webp",
-    "sampledAt": "2026-12-11T14:44:17.794937+00:00",
-    "updatedAt": "2026-12-11T14:44:17.794937+00:00",
+    "sampledAt": "2026-12-11T15:01:22.504194+00:00",
+    "updatedAt": "2026-12-11T15:01:22.504194+00:00",
     "fail_count": 0
   },
   "SXZ7": {
@@ -22156,13 +22158,13 @@
     "followersCount": 29,
     "followingCount": 2,
     "createdAt": "2026-05-07T03:08:45.177Z",
-    "rate": 0.7948,
+    "rate": 0.7945,
     "isBot": true,
     "isPrivate": false,
     "displayName": "マルコフちゃん",
     "avatarUrl": "/uploads/avatars/avatar_36185_1778124271974.webp",
-    "sampledAt": "2026-12-11T12:30:46.463528+00:00",
-    "updatedAt": "2026-12-11T12:30:46.463528+00:00",
+    "sampledAt": "2026-12-11T14:51:38.498070+00:00",
+    "updatedAt": "2026-12-11T14:51:38.498070+00:00",
     "fail_count": 0
   },
   "travel": {
@@ -27861,8 +27863,8 @@
     "isPrivate": false,
     "displayName": "_1",
     "avatarUrl": "/uploads/avatars/avatar_1013_1774494854044.webp",
-    "sampledAt": "2026-12-11T14:45:11.026241+00:00",
-    "updatedAt": "2026-12-11T14:45:11.026241+00:00",
+    "sampledAt": "2026-12-11T14:59:26.134060+00:00",
+    "updatedAt": "2026-12-11T14:59:26.134060+00:00",
     "fail_count": 0
   },
   "876": {
@@ -28755,8 +28757,8 @@
     "isPrivate": false,
     "displayName": "筋トレマン",
     "avatarUrl": "/uploads/avatars/avatar_36460_1781448369756.webp",
-    "sampledAt": "2026-12-11T12:28:27.939839+00:00",
-    "updatedAt": "2026-12-11T12:28:27.939839+00:00",
+    "sampledAt": "2026-12-11T14:49:23.820460+00:00",
+    "updatedAt": "2026-12-11T14:49:23.820460+00:00",
     "fail_count": 0
   },
   "072": {
@@ -29123,8 +29125,8 @@
     "isPrivate": false,
     "displayName": "みどり",
     "avatarUrl": "/uploads/avatars/avatar_885_1792932131907.webp",
-    "sampledAt": "2026-12-11T12:38:18.575733+00:00",
-    "updatedAt": "2026-12-11T12:38:18.575733+00:00",
+    "sampledAt": "2026-12-11T14:58:56.878461+00:00",
+    "updatedAt": "2026-12-11T14:58:56.878461+00:00",
     "fail_count": 0
   },
   "4a": {
@@ -29298,8 +29300,8 @@
     "isPrivate": false,
     "displayName": "i14a",
     "avatarUrl": "/uploads/avatars/avatar_22282_1774262312046.webp",
-    "sampledAt": "2026-12-11T12:36:58.872525+00:00",
-    "updatedAt": "2026-12-11T12:36:58.872525+00:00",
+    "sampledAt": "2026-12-11T14:57:41.951462+00:00",
+    "updatedAt": "2026-12-11T14:57:41.951462+00:00",
     "fail_count": 0
   },
   "k_tar_2124": {
@@ -31627,13 +31629,13 @@
     "followersCount": 54,
     "followingCount": 23,
     "createdAt": "2026-03-24T15:35:11.577Z",
-    "rate": 0.4966,
+    "rate": 0.4965,
     "isBot": false,
     "isPrivate": false,
     "displayName": "みら（yuica_shirahama）",
     "avatarUrl": "/uploads/avatars/avatar_27264_1784374508383.webp",
-    "sampledAt": "2026-12-11T14:45:17.283652+00:00",
-    "updatedAt": "2026-12-11T14:45:17.283652+00:00",
+    "sampledAt": "2026-12-11T15:01:37.681611+00:00",
+    "updatedAt": "2026-12-11T15:01:37.681611+00:00",
     "fail_count": 0
   },
   "Blu": {
@@ -35948,17 +35950,17 @@
   "2": {
     "userId": "10043",
     "username": "2",
-    "postsCount": 38537,
+    "postsCount": 38538,
     "followersCount": 1049,
     "followingCount": 4188,
     "createdAt": "2026-03-22T15:18:36.134Z",
-    "rate": 6.0828,
+    "rate": 6.0827,
     "isBot": false,
     "isPrivate": false,
     "displayName": "會(かい)",
     "avatarUrl": "/uploads/avatars/avatar_10043_1786768119020.webp",
-    "sampledAt": "2026-12-11T14:44:51.712533+00:00",
-    "updatedAt": "2026-12-11T14:44:51.712533+00:00",
+    "sampledAt": "2026-12-11T15:01:24.883429+00:00",
+    "updatedAt": "2026-12-11T15:01:24.883429+00:00",
     "fail_count": 0
   },
   "yis": {
@@ -35968,13 +35970,13 @@
     "followersCount": 735,
     "followingCount": 761,
     "createdAt": "2026-03-23T10:13:58.788Z",
-    "rate": 7.1602,
+    "rate": 7.16,
     "isBot": false,
     "isPrivate": false,
     "displayName": "よいしょ",
     "avatarUrl": "/uploads/avatars/avatar_22996_1790149141643.webp",
-    "sampledAt": "2026-12-11T14:47:03.131517+00:00",
-    "updatedAt": "2026-12-11T14:47:03.131517+00:00",
+    "sampledAt": "2026-12-11T15:00:37.711687+00:00",
+    "updatedAt": "2026-12-11T15:00:37.711687+00:00",
     "fail_count": 0
   },
   "Sham": {
@@ -35984,13 +35986,13 @@
     "followersCount": 523,
     "followingCount": 1086,
     "createdAt": "2026-03-23T05:30:17.529Z",
-    "rate": 0.8905,
+    "rate": 0.8901,
     "isBot": false,
     "isPrivate": false,
     "displayName": "shampp",
     "avatarUrl": "/uploads/avatars/avatar_20593_1788680397000.webp",
-    "sampledAt": "2026-12-11T12:30:55.286299+00:00",
-    "updatedAt": "2026-12-11T12:30:55.286299+00:00",
+    "sampledAt": "2026-12-11T14:55:13.839938+00:00",
+    "updatedAt": "2026-12-11T14:55:13.839938+00:00",
     "fail_count": 0
   },
   "mn": {
@@ -36005,8 +36007,8 @@
     "isPrivate": false,
     "displayName": "mn",
     "avatarUrl": "",
-    "sampledAt": "2026-12-11T12:35:33.350801+00:00",
-    "updatedAt": "2026-12-11T12:35:33.350801+00:00",
+    "sampledAt": "2026-12-11T14:56:16.531839+00:00",
+    "updatedAt": "2026-12-11T14:56:16.531839+00:00",
     "fail_count": 0
   },
   "hU": {
@@ -36032,13 +36034,13 @@
     "followersCount": 156,
     "followingCount": 177,
     "createdAt": "2026-04-17T09:29:11.036Z",
-    "rate": 1.0157,
+    "rate": 1.0156,
     "isBot": false,
     "isPrivate": false,
     "displayName": "Rebena@くねくねアドバイザー",
     "avatarUrl": "/uploads/avatars/avatar_34265_1787408462553.webp",
-    "sampledAt": "2026-12-11T14:44:25.011367+00:00",
-    "updatedAt": "2026-12-11T14:44:25.011367+00:00",
+    "sampledAt": "2026-12-11T15:01:27.998265+00:00",
+    "updatedAt": "2026-12-11T15:01:27.998265+00:00",
     "fail_count": 0
   },
   "Konamikan_dayo": {
@@ -36060,17 +36062,17 @@
   "sato_pu_uq": {
     "userId": "18996",
     "username": "sato_pu_uq",
-    "postsCount": 32248,
+    "postsCount": 32254,
     "followersCount": 346,
     "followingCount": 36,
     "createdAt": "2026-03-23T02:47:45.332Z",
-    "rate": 5.0993,
+    "rate": 5.1001,
     "isBot": false,
     "isPrivate": false,
     "displayName": "萌えサブカルチャークリエイティブ",
     "avatarUrl": "/uploads/avatars/avatar_18996_1788647373663.webp",
-    "sampledAt": "2026-12-11T14:44:50.271806+00:00",
-    "updatedAt": "2026-12-11T14:44:50.271806+00:00",
+    "sampledAt": "2026-12-11T15:00:39.812686+00:00",
+    "updatedAt": "2026-12-11T15:00:39.812686+00:00",
     "fail_count": 0
   },
   "paicha": {
@@ -36101,8 +36103,8 @@
     "isPrivate": false,
     "displayName": "藤堂俊介",
     "avatarUrl": "/uploads/avatars/avatar_33617_1790221248855.webp",
-    "sampledAt": "2026-12-11T12:38:46.286437+00:00",
-    "updatedAt": "2026-12-11T12:38:46.286437+00:00",
+    "sampledAt": "2026-12-11T14:59:24.856814+00:00",
+    "updatedAt": "2026-12-11T14:59:24.856814+00:00",
     "fail_count": 0
   },
   "Sh1rasagiSe2Na": {
@@ -36176,29 +36178,29 @@
     "followersCount": 169,
     "followingCount": 36,
     "createdAt": "2026-03-27T00:57:50.912Z",
-    "rate": 1.981,
+    "rate": 1.9809,
     "isBot": false,
     "isPrivate": false,
     "displayName": "星骸 噎₍˄·͈༝·͈˄₎ฅ˒˒",
     "avatarUrl": "/uploads/avatars/avatar_30222_1795919322979.webp",
-    "sampledAt": "2026-12-11T14:44:33.201738+00:00",
-    "updatedAt": "2026-12-11T14:44:33.201738+00:00",
+    "sampledAt": "2026-12-11T15:00:48.050445+00:00",
+    "updatedAt": "2026-12-11T15:00:48.050445+00:00",
     "fail_count": 0
   },
   "biju_mama": {
     "userId": "17784",
     "username": "biju_mama",
-    "postsCount": 10903,
+    "postsCount": 10904,
     "followersCount": 102,
     "followingCount": 91,
     "createdAt": "2026-03-22T20:23:38.386Z",
-    "rate": 1.7223,
+    "rate": 1.7224,
     "isBot": false,
     "isPrivate": false,
     "displayName": "びじゅママ",
     "avatarUrl": "/uploads/avatars/avatar_17784_1795175548265.webp",
-    "sampledAt": "2026-12-11T14:44:39.992515+00:00",
-    "updatedAt": "2026-12-11T14:44:39.992515+00:00",
+    "sampledAt": "2026-12-11T14:58:17.174392+00:00",
+    "updatedAt": "2026-12-11T14:58:17.174392+00:00",
     "fail_count": 0
   },
   "runapii": {
@@ -36261,8 +36263,8 @@
     "isPrivate": false,
     "displayName": "aloe",
     "avatarUrl": "/uploads/avatars/avatar_138_1777872490169.webp",
-    "sampledAt": "2026-12-11T12:30:05.607651+00:00",
-    "updatedAt": "2026-12-11T12:30:05.607651+00:00",
+    "sampledAt": "2026-12-11T14:50:56.045844+00:00",
+    "updatedAt": "2026-12-11T14:50:56.045844+00:00",
     "fail_count": 0
   },
   "_Rn_": {
@@ -36272,13 +36274,13 @@
     "followersCount": 79,
     "followingCount": 53,
     "createdAt": "2026-10-02T14:01:43.103Z",
-    "rate": 1.7124,
+    "rate": 1.7121,
     "isBot": false,
     "isPrivate": false,
     "displayName": "_Rion_",
     "avatarUrl": "/uploads/avatars/avatar_42529_1794047791856.webp",
-    "sampledAt": "2026-12-11T14:45:04.171270+00:00",
-    "updatedAt": "2026-12-11T14:45:04.171270+00:00",
+    "sampledAt": "2026-12-11T14:59:18.802867+00:00",
+    "updatedAt": "2026-12-11T14:59:18.802867+00:00",
     "fail_count": 0
   },
   "squidtempura": {
@@ -36293,8 +36295,8 @@
     "isPrivate": false,
     "displayName": "squidtempura",
     "avatarUrl": "/uploads/avatars/avatar_105_1774022563611.webp",
-    "sampledAt": "2026-12-11T12:30:08.520685+00:00",
-    "updatedAt": "2026-12-11T12:30:08.520685+00:00",
+    "sampledAt": "2026-12-11T14:50:58.663889+00:00",
+    "updatedAt": "2026-12-11T14:50:58.663889+00:00",
     "fail_count": 0
   },
   "qx3zd": {
@@ -36309,8 +36311,8 @@
     "isPrivate": false,
     "displayName": "はねみ",
     "avatarUrl": "/uploads/avatars/avatar_37373_1783154998473.webp",
-    "sampledAt": "2026-12-11T12:30:10.419324+00:00",
-    "updatedAt": "2026-12-11T12:30:10.419324+00:00",
+    "sampledAt": "2026-12-11T14:51:01.171333+00:00",
+    "updatedAt": "2026-12-11T14:51:01.171333+00:00",
     "fail_count": 0
   },
   "simokitanigiri": {
@@ -36320,13 +36322,13 @@
     "followersCount": 50,
     "followingCount": 34,
     "createdAt": "2026-10-11T09:02:49.553Z",
-    "rate": 0.2916,
+    "rate": 0.2912,
     "isBot": false,
     "isPrivate": false,
     "displayName": "ゆうやす",
     "avatarUrl": "/uploads/avatars/avatar_42586_1795871874811.webp",
-    "sampledAt": "2026-12-11T12:37:03.905311+00:00",
-    "updatedAt": "2026-12-11T12:37:03.905311+00:00",
+    "sampledAt": "2026-12-11T14:57:49.053764+00:00",
+    "updatedAt": "2026-12-11T14:57:49.053764+00:00",
     "fail_count": 0
   },
   "eggieggeggi": {
@@ -36503,8 +36505,8 @@
     "isPrivate": false,
     "displayName": "むめー",
     "avatarUrl": "/uploads/avatars/avatar_54862_1794925047329.webp",
-    "sampledAt": "2026-12-11T14:45:46.720531+00:00",
-    "updatedAt": "2026-12-11T14:45:46.720531+00:00",
+    "sampledAt": "2026-12-11T15:02:19.622946+00:00",
+    "updatedAt": "2026-12-11T15:02:19.622946+00:00",
     "fail_count": 0
   },
   "nti": {
@@ -36519,8 +36521,8 @@
     "isPrivate": false,
     "displayName": "何とか生きてる‎⊂( ᴖ ̫ᴖ )⊃",
     "avatarUrl": "/uploads/avatars/avatar_35555_1784844453279.webp",
-    "sampledAt": "2026-12-11T14:46:39.184823+00:00",
-    "updatedAt": "2026-12-11T14:46:39.184823+00:00",
+    "sampledAt": "2026-12-11T15:00:32.604394+00:00",
+    "updatedAt": "2026-12-11T15:00:32.604394+00:00",
     "fail_count": 0
   },
   "zap": {
@@ -36562,13 +36564,13 @@
     "followersCount": 46,
     "followingCount": 74,
     "createdAt": "2026-11-05T13:35:37.947Z",
-    "rate": 0.8091,
+    "rate": 0.8088,
     "isBot": false,
     "isPrivate": false,
     "displayName": "Ykril",
     "avatarUrl": "/uploads/avatars/avatar_42726_1796907139059.webp",
-    "sampledAt": "2026-12-11T14:46:37.113856+00:00",
-    "updatedAt": "2026-12-11T14:46:37.113856+00:00",
+    "sampledAt": "2026-12-11T15:01:54.785922+00:00",
+    "updatedAt": "2026-12-11T15:01:54.785922+00:00",
     "fail_count": 0
   },
   "maruquuuuuu_999": {
@@ -36610,13 +36612,13 @@
     "followersCount": 66,
     "followingCount": 37,
     "createdAt": "2026-09-14T04:48:56.583Z",
-    "rate": 1.3455,
+    "rate": 1.3453,
     "isBot": false,
     "isPrivate": false,
     "displayName": "天咲ひより",
     "avatarUrl": "/uploads/avatars/avatar_42400_1795121151786.webp",
-    "sampledAt": "2026-12-11T14:46:29.605059+00:00",
-    "updatedAt": "2026-12-11T14:46:29.605059+00:00",
+    "sampledAt": "2026-12-11T15:01:42.412358+00:00",
+    "updatedAt": "2026-12-11T15:01:42.412358+00:00",
     "fail_count": 0
   },
   "3": {
@@ -36631,8 +36633,8 @@
     "isPrivate": false,
     "displayName": "3",
     "avatarUrl": "",
-    "sampledAt": "2026-12-11T12:35:39.216200+00:00",
-    "updatedAt": "2026-12-11T12:35:39.216200+00:00",
+    "sampledAt": "2026-12-11T14:56:21.415930+00:00",
+    "updatedAt": "2026-12-11T14:56:21.415930+00:00",
     "fail_count": 0
   },
   "4": {
@@ -36791,8 +36793,8 @@
     "isPrivate": false,
     "displayName": "森",
     "avatarUrl": "/uploads/avatars/avatar_310_1774217204928.webp",
-    "sampledAt": "2026-12-11T12:30:20.736330+00:00",
-    "updatedAt": "2026-12-11T12:30:20.736330+00:00",
+    "sampledAt": "2026-12-11T14:51:11.265387+00:00",
+    "updatedAt": "2026-12-11T14:51:11.265387+00:00",
     "fail_count": 0
   },
   "y": {
@@ -36834,13 +36836,13 @@
     "followersCount": 69,
     "followingCount": 80,
     "createdAt": "2026-07-05T03:02:17.878Z",
-    "rate": 1.8507,
+    "rate": 1.8506,
     "isBot": false,
     "isPrivate": false,
     "displayName": "あまねちゃん@柚羽(ゆずは)あまね",
     "avatarUrl": "/uploads/avatars/avatar_37380_1795679733535.webp",
-    "sampledAt": "2026-12-11T14:44:43.496375+00:00",
-    "updatedAt": "2026-12-11T14:44:43.496375+00:00",
+    "sampledAt": "2026-12-11T15:01:09.934069+00:00",
+    "updatedAt": "2026-12-11T15:01:09.934069+00:00",
     "fail_count": 0
   }
 }
